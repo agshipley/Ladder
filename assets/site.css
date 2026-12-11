@@ -245,7 +245,6 @@ p { margin: 0; }
 .closing .lede { margin: 20px 0 28px; font-size: 19px; max-width: 30em; }
 .who { border-left: 3px solid var(--blue); padding-left: 22px; font-size: 16px; color: var(--ink-2); }
 .who b { color: var(--ink); display: block; font-size: 17px; margin-bottom: 6px; }
-.todo { margin-top: 18px; padding: 12px 14px; border: 1px dashed var(--amber); border-radius: 8px; background: var(--amber-bg); color: var(--amber-ink); font-size: 14px; }
 @media (max-width: 900px) { .closing .wrap { grid-template-columns: minmax(0, 1fr); gap: 36px; } }
 
 /* ---------- footer ---------- */
