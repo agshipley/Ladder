@@ -82,7 +82,7 @@
     }
     h += "<h4>What we found</h4><p>" + esc(d.found) + "</p>";
     if (d.sources.length) {
-      h += "<h4>Documents read</h4><ul class=\"chips\">" + d.sources.map(function (s) {
+      h += "<h4>Documents it rests on</h4><ul class=\"chips\">" + d.sources.map(function (s) {
         return '<li class="chip">' + esc(s) + "</li>"; }).join("") + "</ul>";
     }
     if (d.expected.length) {
@@ -91,7 +91,7 @@
     }
     if (d.kind) {
       h += '<div class="closes"><div><b>Kind of gap</b>' + esc(d.kind) + "</div><div><b>What Ladder does</b>" + esc(d.does) +
-        "</div><div><b>" + (a.state === "unseen" ? "When it gets graded" : "When it turns green") + "</b>" + esc(d.green) + "</div></div>";
+        "</div><div><b>" + (a.state === "unseen" ? "When it gets read" : "When it turns green") + "</b>" + esc(d.green) + "</div></div>";
     }
     if (d.action && opts.action) {
       h += '<button type="button" class="btn btn--primary" style="margin-top:20px" data-go="3">Draft this document</button>';
@@ -103,7 +103,45 @@
     legendHtml: legendHtml, readoutHtml: readoutHtml, detailHtml: detailHtml };
 
   /* ---------- home page ---------- */
-  var hero = document.getElementById("hero-board");
+  var brain = document.getElementById("brain");
+  if (brain && S.ASK) {
+    var tabsEl = brain.querySelector("[data-tabs]");
+    var bodyEl = brain.querySelector("[data-body]");
+    var chipList = function (list) {
+      return '<ul class="chips">' + list.map(function (s) { return '<li class="chip">' + esc(s) + "</li>"; }).join("") + "</ul>";
+    };
+    var showAsk = function (i, focus) {
+      var a = S.ASK[i];
+      tabsEl.innerHTML = S.ASK.map(function (x, n) {
+        return '<button type="button" role="tab" id="ask-tab-' + n + '" aria-selected="' + (n === i) + '" tabindex="' + (n === i ? 0 : -1) +
+          '" data-ask="' + n + '">' + esc(x.tab) + "</button>";
+      }).join("");
+      var h = '<p class="brain-asked">Asked in Claude</p><p class="brain-q">' + esc(a.q) + '</p><div class="brain-a"><p>' + esc(a.lead) + "</p>";
+      if (a.rows) {
+        h += "<ul>" + a.rows.map(function (r) {
+          return '<li><span class="r-main">' + esc(r.main) + (r.sub ? " <span>" + esc(r.sub) + "</span>" : "") + "</span>" + chipList(r.src) + "</li>";
+        }).join("") + "</ul>";
+      }
+      if (a.draft) h += '<p class="brain-draft">' + esc(a.draft) + "</p>" + chipList(a.src);
+      h += '<p class="brain-close"' + (a.draft ? ' style="margin-top:12px"' : "") + ">" + esc(a.close) + "</p></div>";
+      bodyEl.innerHTML = h;
+      bodyEl.setAttribute("aria-labelledby", "ask-tab-" + i);
+      if (focus) tabsEl.querySelector('[aria-selected="true"]').focus();
+    };
+    tabsEl.addEventListener("click", function (ev) {
+      var b = ev.target.closest("[data-ask]");
+      if (b) showAsk(parseInt(b.getAttribute("data-ask"), 10), false);
+    });
+    tabsEl.addEventListener("keydown", function (ev) {
+      if (ev.key !== "ArrowRight" && ev.key !== "ArrowLeft") return;
+      var cur = parseInt(tabsEl.querySelector('[aria-selected="true"]').getAttribute("data-ask"), 10);
+      var n = (cur + (ev.key === "ArrowRight" ? 1 : S.ASK.length - 1)) % S.ASK.length;
+      ev.preventDefault(); showAsk(n, true);
+    });
+    showAsk(0, false);
+  }
+
+  var hero = document.getElementById("board-panel");
   if (hero) {
     var rowsEl = hero.querySelector("[data-rows]");
     var readout = hero.querySelector("[data-readout]");

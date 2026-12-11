@@ -8,10 +8,10 @@
   var STATES = {
     in:     { label: "In place",           gloss: "Evidence found, with citations." },
     work:   { label: "Needs work",         gloss: "It exists but falls short of the reference." },
-    miss:   { label: "Missing",            gloss: "Not there, and the ingest log confirms it was not simply missed." },
-    unseen: { label: "We couldn't see it", gloss: "The material may exist but was not ingested, so it is not scored as a gap." },
+    miss:   { label: "Missing",            gloss: "Ladder looked for it and did not find it." },
+    unseen: { label: "We couldn't see it", gloss: "The source is not connected, so the area is left unscored." },
     na:     { label: "Doesn't apply",      gloss: "The area is conditional and the condition is not met." },
-    held:   { label: "Held separately",    gloss: "Kept outside the record by policy." },
+    held:   { label: "Held separately",    gloss: "Kept outside the brain by policy." },
     fyi:    { label: "FYI",                gloss: "Reported for context and not scored." }
   };
 
@@ -30,7 +30,7 @@
       ["GTM-16", "Sales enablement collateral", "work", "A sales deck and a pricing sheet exist. No objection handling or competitive notes were found."],
       ["GTM-17", "Win/loss and churn-reason capture", "miss", "Closed-lost deals carry no recorded reason. No churn notes were found."],
       ["GTM-18", "Onboarding and success milestones", "work", "A customer kickoff checklist exists. No milestones define when a customer counts as onboarded."],
-      ["GTM-19", "Support handling", "unseen", "Support runs in Slack, which was not ingested. This area is not scored."],
+      ["GTM-19", "Support handling", "unseen", "Support runs in Slack, which is not connected. This area is not scored."],
       ["GTM-20", "Metrics definitions", "miss", "No document defines recurring revenue, the contents of CAC, or how retention is computed."],
       ["GTM-21", "KPI tracking", "work", "Monthly board slides report revenue and pipeline. The figures change definition between months."],
       ["GTM-22", "Segmented targets and funnel model", "work", "Quarterly targets exist as a single company number. They are not broken down by segment or funnel stage."]
@@ -43,7 +43,7 @@
       ["LEGAL-05", "IP legal paperwork", "in", "Invention assignment agreements are signed for every employee and contractor on the roster."],
       ["LEGAL-06", "Employment and contractor paperwork", "work", "Offer letters are filed for employees. Agreements were not found for three of nine contractors."],
       ["LEGAL-07", "Executed contracts", "in", "Signed customer and vendor contracts are filed with their amendments."],
-      ["LEGAL-08", "Litigation, disputes and claims", "held", "Dispute materials are kept outside the record by policy. Ladder generates nothing in this area."],
+      ["LEGAL-08", "Litigation, disputes and claims", "held", "Dispute materials are kept outside the brain by policy. Ladder generates nothing in this area."],
       ["LEGAL-09", "Privacy and data protection", "work", "A privacy policy is published. No record maps what personal data the product holds."],
       ["LEGAL-10", "Website, accessibility and marketing compliance", "miss", "No review of the website's terms, accessibility, or email marketing practices was found."]
     ]},
@@ -60,19 +60,19 @@
     ]},
     { key: "ENG", name: "Engineering", areas: [
       ["ENG-01", "Architecture and technical decisions", "in", "Design documents and decision records in the wiki cover the main systems."],
-      ["ENG-02", "Code and development practice", "unseen", "The code repository was not ingested. This area is not scored."],
-      ["ENG-03", "CI/CD and deploy", "unseen", "The code repository and its pipeline configuration were not ingested. This area is not scored."],
+      ["ENG-02", "Code and development practice", "unseen", "The code repository is not connected. This area is not scored."],
+      ["ENG-03", "CI/CD and deploy", "unseen", "The code repository and its pipeline configuration are not connected. This area is not scored."],
       ["ENG-04", "Reliability and incidents", "work", "Two incident write-ups exist. No on-call arrangement or severity scale is written down."],
-      ["ENG-05", "Product infrastructure", "unseen", "Infrastructure configuration lives in the code repository, which was not ingested. This area is not scored."],
+      ["ENG-05", "Product infrastructure", "unseen", "Infrastructure configuration lives in the code repository, which is not connected. This area is not scored."],
       ["ENG-06", "Data and continuity", "work", "A backup policy is written. No record shows a restore being tested."],
-      ["ENG-07", "Dependencies", "unseen", "Dependency records live in the code repository, which was not ingested. This area is not scored."],
+      ["ENG-07", "Dependencies", "unseen", "Dependency records live in the code repository, which is not connected. This area is not scored."],
       ["ENG-08", "Knowledge transfer and developer docs", "work", "A setup guide exists for new engineers. It refers to tools the team no longer uses."]
     ]},
     { key: "FIN", name: "Finance", areas: [
       ["FIN-01", "Bookkeeping, close and the finance stack", "in", "Books are closed monthly in the accounting system, with reconciliations on file."],
       ["FIN-02", "Financial reporting and P&L analysis", "in", "Monthly statements are produced with written variance notes."],
       ["FIN-03", "Budget and financial plan", "work", "An annual budget exists. No record shows it compared against actual results."],
-      ["FIN-04", "Financial model", "work", "Two versions of the model are in use. The record does not show which is current."],
+      ["FIN-04", "Financial model", "work", "Two versions of the model are in use. Nothing in the brain shows which is current."],
       ["FIN-05", "Treasury and cash management", "in", "Cash balances and a written policy on where cash is held are on file."],
       ["FIN-06", "Income and franchise tax", "in", "Returns are filed and a named preparer is recorded for each year."],
       ["FIN-07", "Payroll and information returns", "in", "Payroll runs through a provider and year-end forms are on file."],
@@ -127,16 +127,16 @@
   /* Full detail for the areas the demo walks through. */
   var DETAIL = {
     "GTM-20": {
-      found: "No document defines recurring revenue, what is counted inside CAC, or how net and gross retention are computed. Three different figures for average contract value appear in the record. Each rests on a different definition that is never stated.",
+      found: "No document defines recurring revenue, what is counted inside CAC, or how net and gross retention are computed. Three different figures for average contract value appear in the brain. Each rests on a different definition that is never stated.",
       sources: ["Board Deck 2026-01.pdf", "Pricing and packaging.xlsx", "Model v5 FINAL v2.xlsx"],
       expected: ["A definition of recurring revenue", "What is counted inside CAC", "How net and gross revenue retention are computed"],
       kind: "A document, with a decision inside it",
       does: "Ladder drafts the definitions from the company's own material and marks the open choice as Decision required.",
-      green: "A person approves the draft and it enters the record.",
+      green: "A person approves the draft and it joins the brain.",
       action: true
     },
     "GTM-11": {
-      found: "The pipeline is maintained by hand in a spreadsheet. Deals, stages, and owners are recorded. Two copies of the file exist and the record does not show which is current. No written rule says who follows up when a new lead arrives.",
+      found: "The pipeline is maintained by hand in a spreadsheet. Deals, stages, and owners are recorded. Two copies of the file exist and nothing in the brain shows which is current. No written rule says who follows up when a new lead arrives.",
       sources: ["Model v5 FINAL v2.xlsx", "Model v5 FINAL.xlsx"],
       expected: ["One view of every active deal with stage, owner, value, and next step", "A defined path for incoming leads"],
       kind: "A system",
@@ -144,20 +144,20 @@
       green: "The system exists and the records have moved into it."
     },
     "GTM-14": {
-      found: "A slide in the sales kickoff deck describes a weekly pipeline review. No dated review notes or recurring review records appear in the record.",
+      found: "A slide in the sales kickoff deck describes a weekly pipeline review. No dated review notes or recurring review records appear in the brain.",
       sources: ["Sales Kickoff 2026.pdf"],
       expected: ["Dated notes from pipeline reviews", "A recurring review record"],
-      kind: "A habit",
+      kind: "A routine",
       does: "Ladder supplies the scaffold: a review template, a checklist, and a cadence.",
-      green: "Dated review notes start appearing in material ingested on a later run."
+      green: "Dated review notes start appearing in material added to the brain later."
     },
     "ENG-03": {
-      found: "The code repository and its pipeline configuration were not ingested. Ladder cannot tell whether the practice exists, so the area is not scored.",
+      found: "The code repository and its pipeline configuration are not connected. Ladder cannot tell whether the practice exists, so the area is not scored.",
       sources: [],
       expected: [],
       kind: "Not a gap",
-      does: "The coverage disclosure lists the repository as not ingested.",
-      green: "The repository, or an export of its pipeline configuration and deploy history, is ingested and the area is graded."
+      does: "The board lists the repository among the sources it could not see.",
+      green: "The repository, or an export of its pipeline configuration and deploy history, is connected and the area is read."
     },
     "CAP-02": {
       found: "A current fully diluted cap table reconciles to the stock ledger. Each issuance and grant traces to a board consent, and an executed instrument sits behind every line.",
@@ -180,22 +180,48 @@
 
   var QUERY = {
     q: "What is our average contract value?",
-    lead: "The record gives three figures.",
+    lead: "Your documents give three figures.",
     answers: [
       { value: "$48,000", basis: "Annual contract value at signing, including one-time fees", where: "slide 9", doc: "Board Deck 2026-01.pdf" },
       { value: "$41,500", basis: "Annual recurring list price, before discounts", where: "Summary tab", doc: "Pricing and packaging.xlsx" },
       { value: "$36,200", basis: "Annual recurring revenue booked on the 27 closed-won deals", where: "computed from the Deals tab", doc: "Model v5 FINAL v2.xlsx" }
     ],
-    close: "The three sources define contract value differently. Nothing in the record says which definition the company uses."
+    close: "The three sources define contract value differently. Nothing in your documents says which definition the company uses."
   };
 
   var MENU = [
+    { name: "Meeting and call capture", disposition: "Available", tone: "in",
+      note: "Calls can go into the brain now. Syncing them to a CRM waits on a pipeline system of record.", refs: [] },
     { name: "Bill payment and ledger sync", disposition: "Available", tone: "in",
-      note: "Both prerequisite areas are in place.", refs: ["FIN-01", "OPS-07"] },
+      note: "Both areas it depends on are in place.", refs: ["FIN-01", "OPS-07"] },
     { name: "Inbound lead handling", disposition: "Not yet", tone: "work",
-      note: "Two areas need strengthening first.", refs: ["GTM-07", "GTM-11"] },
-    { name: "Whole-corpus intelligence", disposition: "Pilot", tone: "pilot",
-      note: "The capability works. A pilot establishes whether it holds its value at this company's size.", refs: [] }
+      note: "Two areas need work first.", refs: ["GTM-07", "GTM-11"] }
+  ];
+
+  /* Three kinds of question for the home page. All invented, and consistent with the findings above. */
+  var ASK = [
+    { tab: "Find", q: "Which customer contracts renew before the end of March?",
+      lead: "Three contracts renew before March 31.",
+      rows: [
+        { main: "Corvane Logistics", sub: "renews January 15, $52,000 a year", src: ["Corvane MSA 2025.pdf, section 9"] },
+        { main: "Pellam Health", sub: "renews February 28, $38,400 a year", src: ["Pellam order form 2025.pdf"] },
+        { main: "Mapleridge Supply", sub: "renews March 20, $44,000 a year", src: ["Mapleridge MSA and amendment 1.pdf"] }
+      ],
+      close: "Corvane's contract renews automatically unless either side gives 60 days' notice." },
+    { tab: "Connect", q: "What do we have on Corvane Logistics?",
+      lead: "Five documents mention Corvane.",
+      rows: [
+        { main: "The signed agreement and one amendment", sub: "", src: ["Corvane MSA 2025.pdf", "Corvane amendment 1.pdf"] },
+        { main: "The kickoff checklist", sub: "completed in May", src: ["Corvane kickoff checklist.docx"] },
+        { main: "A published case study", sub: "", src: ["Case study, Corvane.pdf"] },
+        { main: "The January board deck", sub: "slide 12 lists Corvane as the largest account", src: ["Board Deck 2026-01.pdf"] }
+      ],
+      close: "No support history is included. Support runs in Slack, which is not connected." },
+    { tab: "Draft", q: "Draft this month's investor update from the board deck and the October P&L.",
+      lead: "Here is a first draft. Each figure comes from the two documents you named.",
+      draft: "October update. Revenue for the month was $84,000, up 6% on September. Two new customers signed, and one renewal closed early. Cash at month end was $5.2 million.",
+      src: ["Monthly P&L 2026-10.xlsx", "Board Deck 2026-10.pdf"],
+      close: "The last investor update in the brain went out in July." }
   ];
 
   var areas = [];
@@ -219,7 +245,7 @@
   window.LADDER_SAMPLE = {
     company: "Example Co.",
     documents: SOURCES.reduce(function (n, s) { return n + s.count; }, 0),
-    STATES: STATES, FUNCTIONS: FUNCTIONS, DETAIL: DETAIL, SOURCES: SOURCES, QUERY: QUERY, MENU: MENU,
+    STATES: STATES, FUNCTIONS: FUNCTIONS, DETAIL: DETAIL, SOURCES: SOURCES, QUERY: QUERY, MENU: MENU, ASK: ASK,
     areas: areas, byId: byId, counts: counts
   };
 })();
