@@ -1,6 +1,6 @@
 # Ladder website: spec
 
-Version 1.1, 2026-12-11. Status: reviewed by Andrew ("good enough for now"), pushed, and published with GitHub Pages. The domain is `ladderai.co`, bought at Wix on 2026-12-11. The domain's records at Wix still have to be pointed at GitHub before the address works.
+Version 1.1, 2026-12-11. Status: reviewed by Andrew ("good enough for now"), pushed, and published with GitHub Pages. The domain is `ladderai.co`, bought at Wix on 2026-12-11. The domain's records at Wix were pointed at GitHub on 2026-12-11. GitHub's own check of the domain had not passed yet when this was written, because the old records were still cached.
 
 ## 1. Purpose and reader
 
@@ -61,6 +61,18 @@ The verdict labels, the coverage disclosure, and the checks on a draft match the
 ## 6. Hosting and cost
 
 **As deployed:** GitHub Pages serves the `website-live` branch, which holds the contents of `site/` at its top level. Work happens on the `website` branch. After each change, `website-live` is regenerated from `site/` (`git subtree split --prefix site`) and pushed, and GitHub rebuilds the site within about a minute. The address is `https://ladderai.co`; `www.ladderai.co` redirects to it once both records are set at Wix. The cost is the domain registration and nothing else.
+
+**Domain records at Wix, set on 2026-12-11** (Wix account, Domains, Manage DNS Records for `ladderai.co`):
+
+| Type | Host | Value | Note |
+|---|---|---|---|
+| A | `ladderai.co` | `185.199.108.153` | Replaced Wix default `185.230.63.171` |
+| A | `ladderai.co` | `185.199.109.153` | Replaced Wix default `185.230.63.186` |
+| A | `ladderai.co` | `185.199.110.153` | Replaced Wix default `185.230.63.107` |
+| A | `ladderai.co` | `185.199.111.153` | Added |
+| CNAME | `www.ladderai.co` | `agshipley.github.io` | Replaced Wix default `cdn3.wixdns.net` |
+
+The four addresses are the ones GitHub lists for a bare domain. The mail records (five MX records for Google Workspace) and the two TXT records were not touched. The domain is not assigned to any Wix site, and it should stay that way: assigning it to a Wix site needs a paid Wix site plan and would point the address away from this site.
 
 The folder is static, so the host can be changed without touching the code.
 
