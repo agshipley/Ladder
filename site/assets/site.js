@@ -141,6 +141,34 @@
     showAsk(0, false);
   }
 
+  var fx = document.getElementById("fx");
+  if (fx) {
+    var fnsEl = fx.querySelector("[data-fns]");
+    var areasEl = fx.querySelector("[data-areas]");
+    var fxRead = fx.querySelector("[data-readout]");
+    var curFn = 0, curArea = "GTM-20";
+    var drawFx = function () {
+      fnsEl.innerHTML = S.FUNCTIONS.map(function (f, i) {
+        return '<button type="button" role="tab" aria-selected="' + (i === curFn) + '" data-fn="' + i + '"><span>' + esc(f.name) +
+          '</span><span class="fx-cells" aria-hidden="true">' + f.areas.map(function (a) {
+            return '<i class="c" data-s="' + a.state + '"></i>'; }).join("") + "</span></button>";
+      }).join("");
+      var f = S.FUNCTIONS[curFn];
+      areasEl.innerHTML = "<h4>" + esc(f.name) + "</h4><ul>" + f.areas.map(function (a) {
+        return '<li><button type="button" data-area="' + a.id + '" aria-pressed="' + (a.id === curArea) + '"><span>' + esc(a.name) +
+          "</span>" + pill(a.state) + "</button></li>";
+      }).join("") + "</ul>";
+      var a = S.byId[curArea], d = S.DETAIL[curArea];
+      fxRead.innerHTML = readoutHtml(a) + (d && d.does ? '<p class="fx-act">' + esc(d.does) + "</p>" : "");
+    };
+    fx.addEventListener("click", function (ev) {
+      var fb = ev.target.closest("[data-fn]"), ab = ev.target.closest("[data-area]");
+      if (fb) { curFn = parseInt(fb.getAttribute("data-fn"), 10); curArea = S.FUNCTIONS[curFn].areas[0].id; drawFx(); fnsEl.querySelector('[aria-selected="true"]').focus(); }
+      else if (ab) { curArea = ab.getAttribute("data-area"); drawFx(); areasEl.querySelector('[aria-pressed="true"]').focus(); }
+    });
+    drawFx();
+  }
+
   var hero = document.getElementById("board-panel");
   if (hero) {
     var rowsEl = hero.querySelector("[data-rows]");
