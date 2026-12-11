@@ -25,6 +25,7 @@
   --blue-deep: #1532ae;
   --blue-wash: #eaeefc;
   --on-blue: #e3e9ff;
+  --navy: #0d1638;
 
   --green: #2e7d5b;  --green-bg: #eaf3ee;
   --amber: #c77e28;  --amber-bg: #faf1e3;  --amber-ink: #8f560f;
@@ -80,11 +81,11 @@ p { margin: 0; }
   .nav .btn { padding: 9px 11px; }
 }
 
-.site-head--blue { position: static; background: var(--blue); border-bottom: 0; backdrop-filter: none; }
+.site-head--blue { position: static; background: var(--navy); border-bottom: 0; backdrop-filter: none; }
 .site-head--blue .brand, .site-head--blue .nav a { color: #fff; }
 .site-head--blue .nav a:hover { color: var(--on-blue); }
-.site-head--blue .nav .btn { color: var(--blue-deep); }
-.site-head--blue .nav .btn:hover { color: var(--blue-deep); }
+.site-head--blue .nav .btn { color: #fff; }
+.site-head--blue .nav .btn:hover { color: #fff; }
 
 /* ---------- buttons ---------- */
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; white-space: nowrap; font: 600 15px/1 var(--sans); padding: 13px 20px; border-radius: 8px; border: 1px solid transparent; cursor: pointer; text-decoration: none; }
@@ -92,8 +93,8 @@ p { margin: 0; }
 .btn--primary:hover { background: var(--blue-deep); color: #fff; }
 .btn--quiet { background: var(--panel); color: var(--ink); border-color: var(--line-2); }
 .btn--quiet:hover { border-color: var(--ink); color: var(--ink); }
-.btn--onblue { background: #fff; color: var(--blue-deep); }
-.btn--onblue:hover { background: var(--on-blue); color: var(--blue-deep); }
+.btn--onblue { background: var(--blue); color: #fff; }
+.btn--onblue:hover { background: #2a50ee; color: #fff; }
 .btn--ghost { background: transparent; color: #fff; border-color: rgba(255, 255, 255, 0.55); }
 .btn--ghost:hover { border-color: #fff; color: #fff; }
 .btn--small { padding: 10px 14px; font-size: 14px; }
@@ -101,13 +102,13 @@ p { margin: 0; }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; }
 
 /* ---------- hero: the brain, on the logo blue ---------- */
-.hero { background: var(--blue); color: #fff; padding: 44px 0 0; }
+.hero { background: var(--navy); color: #fff; padding: 44px 0 0; }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 560px); gap: 64px; align-items: center; padding-bottom: 72px; }
-.hero h1 { font-size: clamp(46px, 6.3vw, 88px); line-height: 0.98; letter-spacing: -0.04em; color: #fff; }
-.hero .lede { font-size: 20px; line-height: 1.5; color: var(--on-blue); max-width: 30em; margin: 28px 0 34px; }
+.hero h1 { font-size: clamp(42px, 5.4vw, 76px); line-height: 1.0; letter-spacing: -0.04em; color: #fff; }
+.hero .lede { font-size: 19.5px; line-height: 1.5; color: #cfd6ee; max-width: 31em; margin: 28px 0 34px; }
 .hero :focus-visible, .closing :focus-visible, .site-head--blue :focus-visible { outline-color: #fff; }
 .reads { list-style: none; margin: 0; padding: 18px 0 24px; display: flex; flex-wrap: wrap; gap: 6px 30px; border-top: 1px solid rgba(255, 255, 255, 0.24); font-size: 15px; color: #fff; font-weight: 500; }
-.reads .reads-lead { color: var(--on-blue); font-weight: 400; }
+.reads .reads-lead { color: #aab4d6; font-weight: 400; }
 @media (max-width: 1040px) {
   .hero { padding-top: 28px; }
   .hero-grid { grid-template-columns: minmax(0, 1fr); gap: 40px; padding-bottom: 48px; }
@@ -372,9 +373,9 @@ p { margin: 0; }
 .test :focus-visible { outline-color: #b9c6ff; }
 
 /* ---------- closing ---------- */
-.closing { background: var(--blue); color: #fff; }
+.closing { background: var(--navy); color: #fff; }
 .closing h2 { font-size: clamp(36px, 4.6vw, 64px); line-height: 1.0; letter-spacing: -0.04em; color: #fff; }
-.closing .lede { margin: 22px 0 30px; font-size: 20px; line-height: 1.5; max-width: 30em; color: var(--on-blue); }
+.closing .lede { margin: 22px 0 30px; font-size: 20px; line-height: 1.5; max-width: 30em; color: #cfd6ee; }
 
 /* ---------- footer ---------- */
 .site-foot { border-top: 1px solid var(--line); padding: 32px 0 44px; background: var(--paper); font-size: 14px; color: var(--ink-2); }
