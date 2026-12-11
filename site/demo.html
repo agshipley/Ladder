@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ladder demo</title>
+<meta name="description" content="A five-step walk through Ladder on a sample company: sources, one cited record, the maturity board, a drafted document, and the re-graded board.">
+<meta property="og:title" content="Ladder demo: a sample company, start to finish">
+<meta property="og:description" content="A five-step walk through Ladder on a sample company: sources, one cited record, the maturity board, a drafted document, and the re-graded board.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/spectral-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="30" height="30">Ladder</a>
+    <nav class="nav" aria-label="Main">
+      <a class="nav-opt" href="index.html#how">How it works</a>
+      <a href="demo.html" aria-current="page">Demo</a>
+      <a href="can-your-company-be-read.html">Essay</a>
+      <a class="btn btn--primary btn--small" href="index.html#contact">Get in touch</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="demo-intro">
+  <div class="wrap">
+    <h1>A sample company, start to finish</h1>
+    <p>Example Co. is invented: a thirty-person B2B software company with a seed round behind it. The screens are simplified. The verdict labels, the coverage disclosure, and the checks on a draft are the ones the product uses.</p>
+  </div>
+</section>
+
+<section class="demo">
+  <div class="wrap" id="demo">
+    <ol class="steps" data-steps aria-label="Demo steps"></ol>
+    <p class="narr" data-narr tabindex="-1"></p>
+    <div class="stage" data-stage></div>
+    <div class="demo-nav">
+      <button type="button" class="btn btn--quiet" data-back>Back</button>
+      <button type="button" class="btn btn--primary" data-next>Next</button>
+    </div>
+    <noscript><p>The demo needs JavaScript to run.</p></noscript>
+  </div>
+</section>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>© 2026 Ladder. This site sets no cookies and runs no analytics.</span>
+    <nav aria-label="Footer">
+      <a href="demo.html">Demo</a>
+      <a href="can-your-company-be-read.html">Essay</a>
+      <a href="https://github.com/agshipley/Ladder">Repository</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="assets/sample.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/demo.js"></script>
+</body>
+</html>
