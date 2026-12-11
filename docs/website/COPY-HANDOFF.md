@@ -11,15 +11,14 @@ Each factual statement carries a tag. VERIFIED means a file was read or a comman
 | Site files | Folder `site/` on branch `website` of the GitHub repository `agshipley/Ladder`. The site files last changed in commit `7ebc684` | VERIFIED: `git ls-remote --heads origin`, 13:53 Pacific |
 | Published copy | Branch `website-live` at commit `7dd069c`. GitHub built and deployed it at 21:52 UTC with the result "success" | VERIFIED: `gh run list -R agshipley/Ladder` |
 | Domain | `ladderai.co`, registered at Wix. Its records (the entries that tell other computers which server answers for the name) were pointed at GitHub at about 13:27 Pacific | VERIFIED on the Wix records screen. The table of records is in the spec, section 6 |
-| Are the records right at the source | Yes, at 14:10 Pacific. Google's public lookup service returned the four GitHub addresses for `ladderai.co` and `agshipley.github.io` for `www.ladderai.co` | VERIFIED: `dns.google` lookups for both names |
-| Has GitHub accepted the domain | Not as of 14:10 Pacific. Its check still reported "NotServedByPagesError" | VERIFIED on the GitHub Pages settings screen |
-| Why not | GitHub's checker is probably still holding a copy of the old Wix records. Each record tells other computers to keep their copy for one hour | UNVERIFIED as the cause |
-| HTTPS (the encrypted form of the address, with the padlock) | Not on. GitHub offers the setting only after its own check of the domain passes | VERIFIED on the GitHub Pages settings screen at about 13:30 Pacific |
+| Live address | `https://ladderai.co` serves the site. `https://www.ladderai.co/` lands on it | VERIFIED at 14:30 Pacific: both loaded in Chrome, and a separate fetch of `https://ladderai.co/` returned the home page headline |
+| GitHub's check of the domain | "DNS check successful" since 14:23 Pacific | VERIFIED on the GitHub Pages settings screen |
+| HTTPS (the encrypted form of the address, with the padlock) | On. "Enforce HTTPS" was ticked at 14:29 Pacific, and the settings screen reads "Your site is live at https://ladderai.co/" | VERIFIED on the GitHub Pages settings screen after a reload |
 | Private preview | `https://claude.ai/artifact/HraWrCjJ1sYT4PhbE2Dnog` ("Ladder website draft"), version `1797026062-76b3`, matches the published files | VERIFIED: publish result, 21:54 UTC |
 
-The build thread has a scheduled check that re-runs GitHub's check of the domain and turns on HTTPS in the GitHub settings once GitHub offers it. The next check is at 14:22 Pacific and it repeats every 15 minutes until the step is done. The copy thread does nothing about the domain.
+The domain work is finished and no scheduled check remains. The copy thread does nothing about the domain.
 
-Copy work does not wait on the domain. A change pushed to `website-live` is built and deployed by GitHub whether or not the domain has taken effect. Until it does, the private preview is the place to look at the pages.
+A change pushed to `website-live` is built and deployed by GitHub and appears at `https://ladderai.co` about a minute later. The private preview is for looking at a change before it is published.
 
 Wix holds the domain registration and its records. Nothing of the site is built or hosted in Wix. The domain must stay unassigned to any Wix site.
 

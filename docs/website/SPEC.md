@@ -1,6 +1,6 @@
 # Ladder website: spec
 
-Version 1.2, 2026-12-11. Status: reviewed by Andrew ("good enough for now"), pushed, and published with GitHub Pages. The domain is `ladderai.co`, bought at Wix on 2026-12-11. The domain's records at Wix were pointed at GitHub on 2026-12-11. At 13:51 Pacific the address did not load yet and GitHub's own check of the domain had not passed. The copy is due for a rewrite with Andrew. His critique and the state of the site are in `docs/website/COPY-HANDOFF.md`.
+Version 1.3, 2026-12-11. Status: reviewed by Andrew ("good enough for now"), pushed, and published with GitHub Pages. The domain is `ladderai.co`, bought at Wix on 2026-12-11. The site has been live at `https://ladderai.co` with HTTPS enforced since 14:29 Pacific on 2026-12-11. The copy is due for a rewrite with Andrew. His critique and the state of the site are in `docs/website/COPY-HANDOFF.md`.
 
 ## 1. Purpose and reader
 
@@ -62,7 +62,7 @@ The verdict labels, the coverage disclosure, and the checks on a draft match the
 
 ## 6. Hosting and cost
 
-**As deployed:** GitHub Pages serves the `website-live` branch, which holds the contents of `site/` at its top level. Work happens on the `website` branch. After each change, `website-live` is regenerated from `site/` (`git subtree split --prefix site`) and pushed, and GitHub rebuilds the site within about a minute. The address is `https://ladderai.co`; `www.ladderai.co` redirects to it once both records are set at Wix. The cost is the domain registration and nothing else.
+**As deployed:** GitHub Pages serves the `website-live` branch, which holds the contents of `site/` at its top level. Work happens on the `website` branch. After each change, `website-live` is regenerated from `site/` (`git subtree split --prefix site`) and pushed, and GitHub rebuilds the site within about a minute. The address is `https://ladderai.co`, and `www.ladderai.co` redirects to it. "Enforce HTTPS" is on in the repository's Pages settings. The cost is the domain registration and nothing else.
 
 **Domain records at Wix, set on 2026-12-11** (Wix account, Domains, Manage DNS Records for `ladderai.co`):
 
@@ -105,7 +105,6 @@ Still open:
 ## 9. Not built yet
 
 - Link preview image. Canonical addresses are in place.
-- "Enforce HTTPS" in the repository's Pages settings. GitHub offers it after the domain resolves.
 - A recorded version of the demo. It can be captured from `demo.html` in a cloud session.
 - A deploy workflow. It depends on the host.
 - A check of how the site reads in a screen reader. Markup uses real headings, lists, tables, buttons and labels, but no screen reader was run.
