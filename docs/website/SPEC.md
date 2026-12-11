@@ -1,6 +1,6 @@
 # Ladder website: spec
 
-Version 1, 2026-12-11. Status: first build complete on the `website` branch, not deployed, not reviewed by Andrew.
+Version 1.1, 2026-12-11. Status: reviewed by Andrew ("good enough for now"), pushed, and published with GitHub Pages. The domain is `ladderai.co`, bought at Wix on 2026-12-11. The domain's records at Wix still have to be pointed at GitHub before the address works.
 
 ## 1. Purpose and reader
 
@@ -24,6 +24,8 @@ Everything is in `site/`. It is plain HTML, CSS and JavaScript with no framework
 | `assets/demo.js` | The demo |
 | `assets/logo.svg` | The logo, redrawn as a vector from the LinkedIn image |
 | `assets/fonts/` | Spectral, Public Sans, IBM Plex Mono (all SIL Open Font License), served from the site itself |
+| `CNAME` | One line, `ladderai.co`. GitHub Pages reads it to know the site's own domain |
+| `.nojekyll` | Empty file. Tells GitHub Pages to serve the files as they are |
 
 The site makes no requests to third parties. It sets no cookies and runs no analytics, and the footer says so. If analytics are added later, the footer sentence has to change.
 
@@ -58,6 +60,8 @@ The verdict labels, the coverage disclosure, and the checks on a draft match the
 
 ## 6. Hosting and cost
 
+**As deployed:** GitHub Pages serves the `website-live` branch, which holds the contents of `site/` at its top level. Work happens on the `website` branch. After each change, `website-live` is regenerated from `site/` (`git subtree split --prefix site`) and pushed, and GitHub rebuilds the site within about a minute. The address is `https://ladderai.co`; `www.ladderai.co` redirects to it once both records are set at Wix. The cost is the domain registration and nothing else.
+
 The folder is static, so the host can be changed without touching the code.
 
 - **GitHub Pages**: free for public repositories on the free plan, with custom domains and HTTPS. No new account. GitHub's published limits page says Pages may not be used as free hosting "to run your online business", and it names e-commerce sites and sites mainly aimed at commercial transactions or commercial software as a service. Whether a company information site with no transactions falls inside that limit is Andrew's call. The page to read is "GitHub Pages limits" in GitHub's documentation.
@@ -75,15 +79,18 @@ A custom domain is the only item that costs money. The first deployment can go o
 
 ## 8. Decisions that are Andrew's
 
-1. Where it is hosted, and whether to push this branch to the public repository now.
-2. The domain name, if any.
-3. The contact route (email address or booking link). The contact button currently points to the GitHub profile and the page carries a visible reminder.
-4. The bio in "Who runs it" and the byline on the essay.
-5. Whether any client may be named. None is named now.
+Decided on 2026-12-11: push to the public repository and host on GitHub Pages; domain `ladderai.co`; contact address `hello@ladderai.co`.
+
+Still open:
+
+1. The bio in "Who runs it" and the byline on the essay.
+2. Whether any client may be named. None is named now.
+3. Whether the `hello@ladderai.co` mailbox exists. The site links to it.
 
 ## 9. Not built yet
 
-- Link preview image and canonical URLs. Both need the final domain.
+- Link preview image. Canonical addresses are in place.
+- "Enforce HTTPS" in the repository's Pages settings. GitHub offers it after the domain resolves.
 - A recorded version of the demo. It can be captured from `demo.html` in a cloud session.
 - A deploy workflow. It depends on the host.
 - A check of how the site reads in a screen reader. Markup uses real headings, lists, tables, buttons and labels, but no screen reader was run.
