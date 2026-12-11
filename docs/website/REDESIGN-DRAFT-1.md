@@ -1,6 +1,6 @@
 # Ladder website: redesign draft 1
 
-Written 2026-12-11 by the copy thread. Status: a draft for Andrew to review. It is not published. The live site is still commit `7dd069c`.
+Written 2026-12-11 by the copy thread, revised the same day after Andrew's answers of 14:24 Pacific. Status: a draft for Andrew to review. It is not published. The live site is still commit `7dd069c`.
 
 Tags: VERIFIED means a file was read or a call was made in this thread, and the evidence is named. REPORTED means it comes from a document or from Andrew. UNVERIFIED means it was not checked.
 
@@ -57,9 +57,10 @@ Page order: hero with the brain, the three stages drawn as rising steps, one sec
 | Stages two and three "are what separate Ladder from a brain on its own" | Characterization | REPORTED: Andrew, 14:04 message; `README.md` line 5 |
 | Documents are indexed by meaning and linked to each other | Assertion | Indexed by meaning: REPORTED, `README.md` line 48. Linked: REPORTED, the project rule that a pipeline without enrichment is not the product. UNVERIFIED on any instance in this thread: the statistics call on RG-Ladder and vv-instance needs a higher permission than this thread has |
 | The brain connects to Claude or ChatGPT with one link | Assertion | REPORTED: the connector steps sent to RG on 2026-08-05; `README.md` line 64 |
-| The company's part is approving access and adding the connector. The team does not install software, sit through screen shares or maintain the system | Commitment | REPORTED: `remote-ingestion-demo-protocol.md` sections 1 and 6, written from one engagement. Needs Andrew's ruling as a public promise |
-| Ladder adds new material on a regular schedule | Commitment | UNVERIFIED. Project memory says one instance is refreshed by hand every couple of weeks. Needs Andrew's ruling |
-| Brains built by Ladder are running at several companies today | Assertion | REPORTED: Andrew, 14:04 message (three clients); `STATE-OF-LADDER.md` ("more than one company"). VERIFIED in part: the RG-Ladder and vv-instance servers answered calls from this thread on 2026-12-11 |
+| The company's part is approving access and adding the connector. The team does not install software, sit through screen shares or maintain the system | Commitment | RULED by Andrew, 14:24: "yes" to the question whether this is the promise for every company |
+| Ladder adds new material "on a schedule you set" | Commitment | RULED by Andrew, 14:24: "it is on a schedule determined by the client on a case by case basis depending on their needs" |
+| Brains are running at a television production company, a professional community business and a creative studio | Assertion | REPORTED: Andrew, 14:04 message names the three clients. The sector words come from project memory and the AbrainOAG page on TBC. No client is named. The choice to describe them by sector is Claude's and is open to overrule |
+| Two of them hold more than 9,000 pages of company material between them | Figure | VERIFIED 2026-12-11: `get_brain_identity` returned 4,443 pages for vv-instance and 4,992 pages for RG-Ladder, which is 9,435. The third brain was not reachable from this thread and is not counted |
 | The eleven functions | Figure | VERIFIED: `README.md` lines 72 to 79, all eleven names match |
 | The model is written for a seed-stage B2B software company in the United States | Boundary | REPORTED: `README.md` lines 53 and 190 |
 | Maturity is in pilot. The full board has been run end to end on a real company's material, with a person reviewing the results | Assertion | REPORTED: `README.md` line 34 and line 213 |
@@ -72,11 +73,21 @@ Page order: hero with the brain, the three stages drawn as rising steps, one sec
 
 What the page does not claim: named customers or results; automations running inside any company's tools; live or real-time syncing; that the model fits other sectors or stages; per-person permissions inside an instance.
 
-## 6. Questions that are Andrew's
+## 6. Andrew's answers, 2026-12-11, 14:24 Pacific
 
-1. The setup promise. The page says the company approves access and adds a connector, and that the team does not install software, sit through screen shares or maintain the system. Is that the promise for every company, including ones that have to export something first?
-2. The refresh promise. The page says Ladder adds new material "on a regular schedule". What may the page promise about how current a brain stays?
-3. Whether the page may say what kinds of companies run a brain today. It now says "several companies" and names none.
+His message, word for word: "1. yes, 2. it is on a schedule determined by the client on a case by case basis depending ont heir needs 3. I hate the word "several" but the brain is running at companies. This should be marketing startup 101, how do you present compelling traction when your traction is still suspect."
+
+1. The setup promise stands for every company.
+2. The refresh line now reads "on a schedule you set".
+3. "Several" is gone. How the traction is presented is Claude's design, in section 6a.
+
+## 6a. How the page presents traction
+
+- Specifics in place of a quantifier. The hero carries a row, "In production at", with the three kinds of company. No count and no name.
+- Depth in place of breadth. The Memory section gives one verified figure: more than 9,000 pages across two of the brains.
+- Proof beside the claim. The working demo and the public repository are one click from every claim about the product.
+- Nothing the product cannot back. No logos, no quotations, no invented figures.
+- Still open, and Andrew's call: one sentence from a client, with or without a name, would be the strongest addition.
 
 ## 7. Not done
 
