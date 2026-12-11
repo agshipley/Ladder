@@ -4,27 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ladder</title>
-<meta name="description" content="Ladder ingests the documents a company gives it into one cited record, grades 83 operating areas against a reference model of a well-run early-stage company, and helps close the gaps it finds.">
+<meta name="description" content="Ladder builds your company a private brain that the AI tools your team uses can read. Then it shows what the company is missing and what it is ready to automate.">
 <meta property="og:title" content="Ladder: can your company be read?">
-<meta property="og:description" content="Ladder ingests the documents a company gives it into one cited record, grades 83 operating areas against a reference model of a well-run early-stage company, and helps close the gaps it finds.">
+<meta property="og:description" content="Ladder builds your company a private brain that the AI tools your team uses can read. Then it shows what the company is missing and what it is ready to automate.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ladderai.co/">
 <link rel="canonical" href="https://ladderai.co/">
 <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/spectral-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
 </head>
-<body>
+<body class="home">
 
-<header class="site-head">
+<header class="site-head site-head--blue">
   <div class="wrap">
     <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="30" height="30">Ladder</a>
     <nav class="nav" aria-label="Main">
       <a class="nav-opt" href="#how">How it works</a>
       <a href="demo.html">Demo</a>
       <a href="can-your-company-be-read.html">Essay</a>
-      <a class="btn btn--primary btn--small" href="#contact">Get in touch</a>
+      <a class="btn btn--onblue btn--small" href="#contact">Get in touch</a>
     </nav>
   </div>
 </header>
@@ -32,147 +31,235 @@
 <main>
 
 <section class="hero">
-  <div class="wrap">
+  <div class="wrap hero-grid">
     <div>
       <h1>Can your company be read?</h1>
-      <p class="lede">Ladder ingests the documents a company gives it into one cited record, grades 83 operating areas against a reference model of what a well-run early-stage company maintains, and helps close the gaps it finds.</p>
+      <p class="lede">Ladder builds your company a private brain, so the AI tools your team already uses, such as Claude and ChatGPT, can answer from the company's own material. Then it goes two stages further. It shows you what the company is missing and what it is ready to automate.</p>
       <div class="actions">
-        <a class="btn btn--primary" href="demo.html">See the demo</a>
-        <a class="btn btn--quiet" href="can-your-company-be-read.html">Read the essay</a>
+        <a class="btn btn--onblue" href="demo.html">See the demo</a>
+        <a class="btn btn--ghost" href="#contact">Get in touch</a>
       </div>
     </div>
 
-    <div class="fb fb--reveal" id="hero-board">
-      <div class="fb-head">
-        <span class="fb-title">Maturity board, Example Co.</span>
-        <span class="fb-note">Sample company, invented data. Select any square.</span>
+    <div class="brain" id="brain">
+      <div class="brain-head">
+        <span class="brain-title">Example Co.'s brain</span>
+        <span class="brain-note">Sample company. Invented data.</span>
       </div>
-      <div class="fb-rows" data-rows role="group" aria-label="83 operating areas grouped by function"></div>
-      <ul class="legend" data-legend aria-label="Verdict counts"></ul>
-      <div class="fb-readout" data-readout aria-live="polite">
-        <p>Each square is one operating area.</p>
+      <div class="brain-tabs" role="tablist" aria-label="Three kinds of question" data-tabs></div>
+      <div class="brain-body" role="tabpanel" aria-live="polite" data-body>
+        <p class="brain-asked">Asked in Claude</p>
+        <p class="brain-q">Which customer contracts renew before the end of March?</p>
       </div>
-      <noscript><p class="fb-note">The board needs JavaScript to draw.</p></noscript>
+      <noscript><p class="brain-note" style="padding:0 22px 20px">The examples need JavaScript to switch.</p></noscript>
     </div>
   </div>
-</section>
-
-<section class="section section--tint">
-  <div class="wrap split">
-    <div class="lead-col">
-      <h2>The problem</h2>
-      <p>An excerpt from the essay <a href="can-your-company-be-read.html">Can Your Company Be Read?</a></p>
-    </div>
-    <div class="prose prose--serif">
-      <p>In most companies right now the same AI is being used in two ways. The official way has a budget line, a vendor, a steering committee, and a pilot that has been six weeks from production for three quarters. The unofficial way is an analyst a few floors down who pastes her meeting notes into a consumer chatbot and gets an hour of her afternoon back. MIT's 2025 study of enterprise AI found the second pattern in nearly every organization it examined.<sup><a href="can-your-company-be-read.html#note-1" aria-label="Note 1 in the essay">1</a></sup></p>
-      <p>The tool is the same in both cases. It works for the individual and fails for the institution, and the reason has nothing to do with the software. The analyst supplies her own context with every prompt. She knows what she is working on, what happened in the meeting, and what the client actually said. The organization's context is not in anyone's head, and it is not written down anywhere either.</p>
-      <p class="skip" aria-hidden="true">[...]</p>
-      <p>The useful test is this. Suppose a competent stranger, human or machine, is handed everything the company has written down and nothing else. Can that stranger act on the company's behalf without someone stopping by to explain? If so, the company is legible. If not, it is not.</p>
-      <a class="more" href="can-your-company-be-read.html">Read the whole essay</a>
-    </div>
+  <div class="wrap">
+    <ul class="reads" aria-label="Sources Ladder builds a brain from">
+      <li class="reads-lead">Built from where the knowledge already lives</li>
+      <li>Google Drive</li>
+      <li>Notion</li>
+      <li>Slack</li>
+      <li>Email</li>
+      <li>Meeting transcripts</li>
+      <li>AI chat history</li>
+    </ul>
   </div>
 </section>
 
 <section class="section" id="how">
   <div class="wrap">
     <div class="section-head">
-      <h2>What Ladder does</h2>
-      <p>Ladder has three layers. They are built in order, and each depends on the one before it.</p>
+      <h2>The brain is the first of three stages</h2>
+      <p>The first stage is a company brain, which other providers also offer. The second and third stages are what separate Ladder from a brain on its own. Each stage stands on the one below it: the board judges what the brain holds, and automations are offered where the board shows the groundwork is in place.</p>
     </div>
-    <ol class="layers">
-      <li>
+    <ol class="steps3">
+      <li class="step step--live">
+        <span class="step-n">Stage 1</span>
         <h3>Memory</h3>
-        <p class="what">Documents, spreadsheets, decks, PDFs, policies, and transcripts are ingested into one knowledge base. Any AI client that speaks the Model Context Protocol can query it, including Claude and ChatGPT. Search results point back to the source documents.</p>
-        <div class="status"><span class="pill pill--in">In production</span>Runs in production on live company instances.</div>
+        <p class="step-what">Your company's brain</p>
+        <p>What the company has written, assembled in one private place and readable by the AI tools your team uses.</p>
+        <span class="step-tag">In production</span>
       </li>
-      <li>
+      <li class="step step--pilot">
+        <span class="step-n">Stage 2</span>
         <h3>Maturity</h3>
-        <p class="what">The record is judged against a reference model of what a well-run early-stage company maintains: 83 operating areas across 11 functions. Each area gets a verdict, the reasoning behind it, and the documents it relied on.</p>
-        <div class="status"><span class="pill pill--in">Built</span>The full board has been run end to end against a real company's documents, with a person adjudicating the results. Draft quality still varies by document type.</div>
+        <p class="step-what">Where the company stands</p>
+        <p>The company is read, function by function, against what a well-run company at your stage has in place. You see what is there, what is thin and what is missing.</p>
+        <span class="step-tag">In pilot</span>
       </li>
-      <li>
+      <li class="step step--next">
+        <span class="step-n">Stage 3</span>
         <h3>Leverage</h3>
-        <p class="what">A menu of ten automation opportunities, each checked against the company's own board and a short set of intake questions. An item is marked available when its prerequisite areas are in place. When they are not, the menu names the areas to fix first.</p>
-        <div class="status"><span class="pill pill--work">Partly built</span>The menu and its qualification logic are built. Automations that run inside a company's own tools are the next stage of work and are not deployed.</div>
+        <p class="step-what">What it is ready to automate</p>
+        <p>Automation is offered where the groundwork exists. Where it does not, you get a named list of what to fix first.</p>
+        <span class="step-tag">In development</span>
       </li>
     </ol>
-    <p class="fineprint">The reference model is calibrated for a US, seed-stage B2B software company. It has not been validated as a standard for other sectors or stages. The detail is in <a href="https://github.com/agshipley/Ladder/blob/main/STATE-OF-LADDER.md">State of Ladder</a>.</p>
   </div>
 </section>
 
-<section class="section section--tint" id="board">
+<section class="section section--tint stage" id="memory">
   <div class="wrap">
-    <div class="section-head">
-      <h2>How the board reads a company</h2>
-      <p>Each area becomes a tile with a verdict. Behind the verdict are the reasoning, the documents it relied on, and the specific elements that were expected and not found.</p>
-    </div>
-    <div class="split">
-      <div>
-        <table class="ledger">
-          <thead><tr><th scope="col">Verdict</th><th scope="col">What it means</th></tr></thead>
-          <tbody>
-            <tr><td><span class="pill pill--in">In place</span></td><td>Evidence found, with citations.</td></tr>
-            <tr><td><span class="pill pill--work">Needs work</span></td><td>It exists but falls short of the reference.</td></tr>
-            <tr><td><span class="pill pill--miss">Missing</span></td><td>Not there, and the ingest log confirms it was not simply missed.</td></tr>
-            <tr><td><span class="pill pill--unseen">We couldn't see it</span></td><td>The material may exist but was not ingested, so it is not scored as a gap.</td></tr>
-            <tr><td><span class="pill pill--na">Doesn't apply</span></td><td>The area is conditional and the condition is not met.</td></tr>
-          </tbody>
-        </table>
-        <p class="fineprint">The difference between Missing and We couldn't see it is deliberate. A board that reports a gap when the document was never uploaded loses trust quickly. Each board run carries a coverage disclosure stating what was and was not ingested. Other labels mark areas that are informational or held outside the record by policy.</p>
-        <div class="actions" style="margin-top:28px"><a class="btn btn--primary" href="demo.html">Walk through a sample board</a></div>
+    <div class="split split--even">
+      <div class="stage-copy">
+        <p class="stage-kicker"><span class="rungs" aria-hidden="true"><i></i><i></i><i class="on"></i></span>Stage 1</p>
+        <h2>Memory: your company's brain</h2>
+        <blockquote class="pull">
+          <p>The analyst supplies her own context with every prompt. She knows what she is working on, what happened in the meeting, and what the client actually said. The organization's context is not in anyone's head, and it is not written down anywhere either.</p>
+          <footer>From the essay <a href="can-your-company-be-read.html">Can Your Company Be Read?</a></footer>
+        </blockquote>
+        <p>The first stage assembles that context. Ladder reads the places your company's knowledge already lives and builds the brain from them. Documents are indexed by meaning and linked to each other, so a question about a customer brings back the contract, the kickoff notes and the board slide that mentions them.</p>
+        <p>Your team keeps the AI tools it already uses. The brain connects to Claude or ChatGPT with one link. After that, anyone on the team can ask it a question from there and get an answer drawn from the company's material, with the sources named.</p>
+        <p class="stage-status"><span class="pill pill--stage">In production</span>Brains built by Ladder are running at several companies today.</p>
       </div>
       <div>
-        <p class="fb-note" style="margin-bottom:10px">One area from the sample board. Invented data.</p>
-        <div class="detail" id="example-detail"></div>
+        <div class="setup">
+          <div class="setup-head">What setting it up asks of you</div>
+          <div class="setup-grid">
+            <div class="setup-col">
+              <h4>You</h4>
+              <ul>
+                <li>Approve access to the places your company's knowledge lives.</li>
+                <li>Add the connector to Claude or ChatGPT.</li>
+              </ul>
+            </div>
+            <div class="setup-col setup-col--ladder">
+              <h4>Ladder</h4>
+              <ul>
+                <li>Reads every source you approved.</li>
+                <li>Structures and links what it reads.</li>
+                <li>Hosts the brain on an instance used by your company alone.</li>
+                <li>Keeps it running and adds new material on a regular schedule.</li>
+                <li>Tells you what it could not read.</li>
+              </ul>
+            </div>
+          </div>
+          <p class="setup-foot">Your team does not install software, sit through screen shares or maintain the system.</p>
+        </div>
+        <dl class="uses">
+          <div>
+            <dt>Find what the company knows</dt>
+            <dd>Ask in plain English. The answer comes with its sources, even when nobody remembers what the file was called.</dd>
+          </div>
+          <div>
+            <dt>See what is connected</dt>
+            <dd>Ask what the company has on a customer, a deal or a project, and get the documents that touch it.</dd>
+          </div>
+          <div>
+            <dt>Work from your own material</dt>
+            <dd>Drafts, summaries and plans are written from the company's own material, so they start out specific to the company.</dd>
+          </div>
+        </dl>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section" id="gaps">
+<section class="section stage" id="maturity">
   <div class="wrap">
-    <div class="section-head">
-      <h2>How a gap closes</h2>
-      <p>Gaps are not all the same kind. The useful question about any gap is what would have to happen for it to close.</p>
+    <div class="split split--even">
+      <div class="stage-copy">
+        <p class="stage-kicker"><span class="rungs" aria-hidden="true"><i></i><i class="on"></i><i class="on"></i></span>Stage 2</p>
+        <h2>Maturity: where the company stands</h2>
+        <p>A brain answers from what the company has written. The second stage looks for what is absent: the documents nobody wrote, the systems nobody set up, the routines that do not run and the decisions nobody made.</p>
+        <p>Ladder holds a model of what a well-run company has in place, organized the way a company is organized: go-to-market, product, operations, people, legal, capital, finance, engineering, AI operations, compliance and vision. It reads your brain for evidence, function by function, and gives you a board.</p>
+        <p>Each square on the board has a verdict, the reasoning behind it and the documents it rests on. The model is written for a seed-stage B2B software company in the United States, so a young company is judged against what a company of its age should have.</p>
+        <p class="stage-status"><span class="pill pill--stage">In pilot</span>The full board has been run end to end on a real company's material, with a person reviewing the results.</p>
+        <div class="actions" style="margin-top:28px"><a class="btn btn--primary" href="demo.html">Walk through this board in the demo</a></div>
+      </div>
+      <div>
+        <div class="fb" id="board-panel">
+          <div class="fb-head">
+            <span class="fb-title">Example Co., read function by function</span>
+            <span class="fb-note">Sample company. Invented data. Select any square.</span>
+          </div>
+          <div class="fb-rows" data-rows role="group" aria-label="Maturity board for Example Co., grouped by function"></div>
+          <ul class="legend" data-legend aria-label="Verdict counts"></ul>
+          <div class="fb-readout" data-readout aria-live="polite">
+            <p>Each square is one area of the company.</p>
+          </div>
+          <noscript><p class="fb-note">The board needs JavaScript to draw.</p></noscript>
+        </div>
+        <dl class="vlist">
+          <div><dt><span class="pill pill--in">In place</span></dt><dd>The evidence is in the brain.</dd></div>
+          <div><dt><span class="pill pill--work">Needs work</span></dt><dd>It exists and falls short.</dd></div>
+          <div><dt><span class="pill pill--miss">Missing</span></dt><dd>Ladder looked for it and did not find it.</dd></div>
+          <div><dt><span class="pill pill--unseen">We couldn't see it</span></dt><dd>The source is not connected, so the area is left unscored.</dd></div>
+        </dl>
+      </div>
     </div>
-    <div class="table-scroll">
-      <table class="ledger ledger--stack">
-        <thead><tr><th scope="col">What is missing</th><th scope="col">Example</th><th scope="col">What Ladder does</th><th scope="col">When the area turns green</th></tr></thead>
-        <tbody>
-          <tr><td class="k">A document</td><td class="eg" data-l="Example">There is no written definition of recurring revenue.</td><td data-l="What Ladder does">Drafts the document from the company's own material.</td><td data-l="When the area turns green">A person approves the draft and it enters the record.</td></tr>
-          <tr><td class="k">A system</td><td class="eg" data-l="Example">The pipeline lives in a spreadsheet.</td><td data-l="What Ladder does">Recommends the class of system and seeds its structure from existing data.</td><td data-l="When the area turns green">The system exists and the records have moved into it.</td></tr>
-          <tr><td class="k">A habit</td><td class="eg" data-l="Example">A review cadence is written down but never runs.</td><td data-l="What Ladder does">Provides the scaffold: a template, a checklist, a cadence.</td><td data-l="When the area turns green">Evidence that the practice runs appears in later material.</td></tr>
-        </tbody>
-      </table>
+    <div class="cols-head">
+      <h3>The board is also the work list</h3>
+      <p>Ladder works on each gap in the way that kind of gap can be closed.</p>
     </div>
-    <p class="fineprint">A generated policy that nobody follows is what the board exists to catch. A generated document turns an area green only where the document itself is the requirement.</p>
-    <p class="fineprint">Some documents contain a choice that only the company can make. Where a draft reaches one, it states the question, lists the candidate answers found in the company's documents, and marks it Decision required. The <a href="can-your-company-be-read.html">essay</a> treats this as a fourth kind of gap, the kind that closes when someone with authority decides.</p>
+    <div class="cols cols--4">
+      <div>
+        <h3>A missing document</h3>
+        <p>Ladder drafts it from your own material and checks each quotation against its source. A person approves it before it counts.</p>
+      </div>
+      <div>
+        <h3>A missing system</h3>
+        <p>Ladder recommends the kind of system and lays out its structure from the data you already keep, such as a pipeline spreadsheet.</p>
+      </div>
+      <div>
+        <h3>A routine that does not run</h3>
+        <p>Ladder supplies the template and the cadence. The board changes when later material shows the routine running.</p>
+      </div>
+      <div>
+        <h3>A decision nobody made</h3>
+        <p>Ladder lays out the options it found in your documents and marks the decision as yours.</p>
+      </div>
+    </div>
+    <p class="fineprint">Only a missing document can be closed by writing one. Ladder does not mark a system or a routine as in place because it produced a document about it.</p>
   </div>
 </section>
 
-<section class="section section--tint" id="leverage">
-  <div class="wrap split">
-    <div class="lead-col">
-      <h2>What the company is ready to automate</h2>
-      <p>The menu has ten automation opportunities. Each is checked against the company's own board and a short set of intake questions, then marked available, not yet, pilot, or not offered.</p>
-      <p>These are three examples for the sample company, worked from the prerequisite mapping in the public repository.</p>
+<section class="section section--tint stage" id="leverage">
+  <div class="wrap">
+    <div class="split split--even">
+      <div class="stage-copy">
+        <p class="stage-kicker"><span class="rungs" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></span>Stage 3</p>
+        <h2>Leverage: what the company is ready to automate</h2>
+        <p>An automation runs on something: a system of record, a defined process, a person who owns it. Ladder checks the board for those before it offers one.</p>
+        <p>Where the groundwork is in place, the automation is available. Where it is not, Ladder names the areas to fix first. Some work is better left with people, and the menu says that as well.</p>
+        <p>The destination is a company whose routine work runs in loops that feed the brain. In sales, leads in the CRM become scheduled calls. The calls are recorded and transcribed. The notes go back into the CRM and the brain, follow-ups go out, and the results shape next quarter's targets.</p>
+        <p class="stage-status"><span class="pill pill--stage">In development</span>Today Ladder tells a company which automations it is ready for and what stands between it and the rest. Running those loops inside a company's own tools is what Ladder is building next.</p>
+      </div>
+      <div>
+        <div class="menu-card">
+          <div class="fb-head">
+            <span class="fb-title">Example Co.'s automation menu</span>
+            <span class="fb-note">A few items. Invented data.</span>
+          </div>
+          <ul class="menu" id="menu"></ul>
+        </div>
+        <div class="loop">
+          <p class="loop-title">The sales loop, as designed</p>
+          <ol>
+            <li>Leads in the CRM</li>
+            <li>Calls scheduled</li>
+            <li>Calls recorded</li>
+            <li>Notes filed</li>
+            <li>Follow-ups sent</li>
+          </ol>
+          <p class="loop-back">Results shape next quarter's targets, and the loop starts again.</p>
+        </div>
+      </div>
     </div>
-    <ul class="menu" id="menu"></ul>
   </div>
 </section>
 
 <section class="section" id="trust">
   <div class="wrap">
     <div class="section-head">
-      <h2>How a company's material is handled</h2>
+      <h2>How your material is handled</h2>
     </div>
     <ul class="points">
-      <li><b>One company per instance</b><span>Each company gets its own repository, database, and services. No shared system holds several companies' data.</span></li>
-      <li><b>Documents are evidence</b><span>Ingested material is treated as evidence. Ladder does not rewrite it on its own.</span></li>
-      <li><b>Generated material is labeled</b><span>Anything Ladder drafted is marked on the board, and the board can be limited to the company's own evidence.</span></li>
-      <li><b>A person approves every draft</b><span>Drafts are approved one at a time. Documents that need attorney or HR review cannot be finalized until that review is recorded.</span></li>
-      <li><b>Spend is capped</b><span>Batch runs carry an explicit dollar cap and stop at the cap.</span></li>
-      <li><b>The method is public</b><span>The reference model, criteria, templates, and code are in a <a href="https://github.com/agshipley/Ladder">public repository</a>. No customer documents or board runs are included.</span></li>
+      <li><b>One company per instance</b><span>Your brain has its own database and services. No shared system holds two companies' material.</span></li>
+      <li><b>What Ladder reads stays as it was</b><span>Ladder does not rewrite your documents. Anything it drafts is labeled as generated, and the board can be limited to your own material.</span></li>
+      <li><b>A person approves every draft</b><span>Drafts are approved one at a time. Documents that need a lawyer's or an HR review wait until that review is recorded.</span></li>
+      <li><b>The method is public</b><span>The model, the criteria and the code are in a <a href="https://github.com/agshipley/Ladder">public repository</a>. No customer material is in it.</span></li>
     </ul>
   </div>
 </section>
@@ -198,11 +285,11 @@
 
 <section class="section closing" id="contact">
   <div class="wrap">
-    <h2>See a board for your own company</h2>
-    <p class="lede">Ladder is deployed as a dedicated instance per company. It starts from the documents the company hands over.</p>
+    <h2>Talk to us about your company</h2>
+    <p class="lede">Ladder is set up one company at a time. Tell us where your company's knowledge lives and what you want to be able to ask it.</p>
     <div class="actions">
-      <a class="btn btn--primary" href="mailto:hello@ladderai.co">Email hello@ladderai.co</a>
-      <a class="btn btn--quiet" href="demo.html">See the demo first</a>
+      <a class="btn btn--onblue" href="mailto:hello@ladderai.co">Email hello@ladderai.co</a>
+      <a class="btn btn--ghost" href="demo.html">See the demo first</a>
     </div>
   </div>
 </section>

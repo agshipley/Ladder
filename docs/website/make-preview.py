@@ -13,11 +13,11 @@ import shutil
 import sys
 
 SEARCH = {
-    "index.html": "Draft of the Ladder company website. The home page explains a company knowledge and operational maturity product and shows a sample maturity board as rows of colored squares that can be selected. It has a light paper background, serif headings and blue buttons, and links to a five-step product demo and an essay.",
-    "demo.html": "Five-step clickable product demo for Ladder on an invented sample company. A viewer steps through sources, a cited question and answer, a maturity board of tiles, a drafted document with a decision to make, and the re-graded result.",
+    "index.html": "Draft of the Ladder company website. The home page opens on a blue hero with a sample company brain answering three kinds of question, then presents three product stages drawn as rising steps: the company brain, a maturity board shown as rows of colored squares by company function, and automation readiness. It links to a five-step product demo and an essay.",
+    "demo.html": "Five-step clickable product demo for Ladder on an invented sample company. A viewer steps through connected sources, a question answered from the company brain with its sources, a maturity board of tiles, a drafted document with a decision to make, and what changed afterwards.",
     "can-your-company-be-read.html": "The essay Can Your Company Be Read?, set as a long-form article page with serif type, footnotes and a link to the Ladder demo.",
 }
-FONTS = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600;700&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&display=swap">'
+FONTS = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&display=swap">'
 
 
 def main(src, out):
