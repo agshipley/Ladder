@@ -11,12 +11,13 @@ Each factual statement carries a tag. VERIFIED means a file was read or a comman
 | Site files | Folder `site/` on branch `website` of the GitHub repository `agshipley/Ladder`. The site files last changed in commit `7ebc684` | VERIFIED: `git ls-remote --heads origin`, 13:53 Pacific |
 | Published copy | Branch `website-live` at commit `7dd069c`. GitHub built and deployed it at 21:52 UTC with the result "success" | VERIFIED: `gh run list -R agshipley/Ladder` |
 | Domain | `ladderai.co`, registered at Wix. Its records (the entries that tell other computers which server answers for the name) were pointed at GitHub at about 13:27 Pacific | VERIFIED on the Wix records screen. The table of records is in the spec, section 6 |
-| Does the address load | No, as of 13:51 Pacific | VERIFIED: fetches of `http://ladderai.co/index.html` and `http://www.ladderai.co/` both failed |
-| Why not | The old Wix records are probably still cached. Each record tells other computers to keep their copy for one hour | UNVERIFIED as the cause |
+| Are the records right at the source | Yes, at 14:10 Pacific. Google's public lookup service returned the four GitHub addresses for `ladderai.co` and `agshipley.github.io` for `www.ladderai.co` | VERIFIED: `dns.google` lookups for both names |
+| Has GitHub accepted the domain | Not as of 14:10 Pacific. Its check still reported "NotServedByPagesError" | VERIFIED on the GitHub Pages settings screen |
+| Why not | GitHub's checker is probably still holding a copy of the old Wix records. Each record tells other computers to keep their copy for one hour | UNVERIFIED as the cause |
 | HTTPS (the encrypted form of the address, with the padlock) | Not on. GitHub offers the setting only after its own check of the domain passes | VERIFIED on the GitHub Pages settings screen at about 13:30 Pacific |
 | Private preview | `https://claude.ai/artifact/HraWrCjJ1sYT4PhbE2Dnog` ("Ladder website draft"), version `1797026062-76b3`, matches the published files | VERIFIED: publish result, 21:54 UTC |
 
-The build thread has a scheduled check that loads the domain, and turns on HTTPS in the GitHub settings once the domain loads. The first check is at 14:35 Pacific and it repeats until the step is done. The copy thread does nothing about the domain.
+The build thread has a scheduled check that re-runs GitHub's check of the domain and turns on HTTPS in the GitHub settings once GitHub offers it. The next check is at 14:22 Pacific and it repeats every 15 minutes until the step is done. The copy thread does nothing about the domain.
 
 Copy work does not wait on the domain. A change pushed to `website-live` is built and deployed by GitHub whether or not the domain has taken effect. Until it does, the private preview is the place to look at the pages.
 
@@ -109,7 +110,7 @@ If the copy thread has no shell and no repository access, it can still settle th
 ## 7. Rules Andrew set on 2026-12-11
 
 - Console and browser chores are done by Claude. His words: "don't tell me to go into wix.com and start clicking things you can do yourself" and "when I said build the website I didn't say force me to sit around waiting to click buttons you can click yourself. I meant build and deploy the fucking website".
-- Of his two connected Chrome browsers, the one the extension lists as Browser 2 (device id `20cecb14-973e-4c29-9ad7-488a892741dc`) is signed in to Wix and GitHub. Browser 1 is not signed in to Wix. He is not asked which to use.
+- Of his two connected Chrome browsers, the one with device id `20cecb14-973e-4c29-9ad7-488a892741dc` is signed in to Wix and GitHub. The other one is not signed in to Wix. The extension's display names ("Browser 1", "Browser 2") swapped between 13:25 and 14:07 Pacific, so the device id is the only reliable way to pick. He is not asked which to use.
 - "Whenever you start messing around in the browser it slows my computer to a crawl every time". Copy work needs no browser.
 - Claude does not type passwords. If a console signs him out, he signs back in and Claude continues.
 - No client is named on the site. Naming one is his call.
