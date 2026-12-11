@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ladder</title>
+<meta name="description" content="Ladder ingests the documents a company gives it into one cited record, grades 83 operating areas against a reference model of a well-run early-stage company, and helps close the gaps it finds.">
+<meta property="og:title" content="Ladder: can your company be read?">
+<meta property="og:description" content="Ladder ingests the documents a company gives it into one cited record, grades 83 operating areas against a reference model of a well-run early-stage company, and helps close the gaps it finds.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/spectral-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/public-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="30" height="30">Ladder</a>
+    <nav class="nav" aria-label="Main">
+      <a class="nav-opt" href="#how">How it works</a>
+      <a href="demo.html">Demo</a>
+      <a href="can-your-company-be-read.html">Essay</a>
+      <a class="btn btn--primary btn--small" href="#contact">Get in touch</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>Can your company be read?</h1>
+      <p class="lede">Ladder ingests the documents a company gives it into one cited record, grades 83 operating areas against a reference model of what a well-run early-stage company maintains, and helps close the gaps it finds.</p>
+      <div class="actions">
+        <a class="btn btn--primary" href="demo.html">See the demo</a>
+        <a class="btn btn--quiet" href="can-your-company-be-read.html">Read the essay</a>
+      </div>
+    </div>
+
+    <div class="fb fb--reveal" id="hero-board">
+      <div class="fb-head">
+        <span class="fb-title">Maturity board, Example Co.</span>
+        <span class="fb-note">Sample company, invented data. Select any square.</span>
+      </div>
+      <div class="fb-rows" data-rows role="group" aria-label="83 operating areas grouped by function"></div>
+      <ul class="legend" data-legend aria-label="Verdict counts"></ul>
+      <div class="fb-readout" data-readout aria-live="polite">
+        <p>Each square is one operating area.</p>
+      </div>
+      <noscript><p class="fb-note">The board needs JavaScript to draw.</p></noscript>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint">
+  <div class="wrap split">
+    <div class="lead-col">
+      <h2>The problem</h2>
+      <p>An excerpt from the essay <a href="can-your-company-be-read.html">Can Your Company Be Read?</a></p>
+    </div>
+    <div class="prose prose--serif">
+      <p>In most companies right now the same AI is being used in two ways. The official way has a budget line, a vendor, a steering committee, and a pilot that has been six weeks from production for three quarters. The unofficial way is an analyst a few floors down who pastes her meeting notes into a consumer chatbot and gets an hour of her afternoon back. MIT's 2025 study of enterprise AI found the second pattern in nearly every organization it examined.<sup><a href="can-your-company-be-read.html#note-1" aria-label="Note 1 in the essay">1</a></sup></p>
+      <p>The tool is the same in both cases. It works for the individual and fails for the institution, and the reason has nothing to do with the software. The analyst supplies her own context with every prompt. She knows what she is working on, what happened in the meeting, and what the client actually said. The organization's context is not in anyone's head, and it is not written down anywhere either.</p>
+      <p class="skip" aria-hidden="true">[...]</p>
+      <p>The useful test is this. Suppose a competent stranger, human or machine, is handed everything the company has written down and nothing else. Can that stranger act on the company's behalf without someone stopping by to explain? If so, the company is legible. If not, it is not.</p>
+      <a class="more" href="can-your-company-be-read.html">Read the whole essay</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="how">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>What Ladder does</h2>
+      <p>Ladder has three layers. They are built in order, and each depends on the one before it.</p>
+    </div>
+    <ol class="layers">
+      <li>
+        <h3>Memory</h3>
+        <p class="what">Documents, spreadsheets, decks, PDFs, policies, and transcripts are ingested into one knowledge base. Any AI client that speaks the Model Context Protocol can query it, including Claude and ChatGPT. Search results point back to the source documents.</p>
+        <div class="status"><span class="pill pill--in">In production</span>Runs in production on live company instances.</div>
+      </li>
+      <li>
+        <h3>Maturity</h3>
+        <p class="what">The record is judged against a reference model of what a well-run early-stage company maintains: 83 operating areas across 11 functions. Each area gets a verdict, the reasoning behind it, and the documents it relied on.</p>
+        <div class="status"><span class="pill pill--in">Built</span>The full board has been run end to end against a real company's documents, with a person adjudicating the results. Draft quality still varies by document type.</div>
+      </li>
+      <li>
+        <h3>Leverage</h3>
+        <p class="what">A menu of ten automation opportunities, each checked against the company's own board and a short set of intake questions. An item is marked available when its prerequisite areas are in place. When they are not, the menu names the areas to fix first.</p>
+        <div class="status"><span class="pill pill--work">Partly built</span>The menu and its qualification logic are built. Automations that run inside a company's own tools are the next stage of work and are not deployed.</div>
+      </li>
+    </ol>
+    <p class="fineprint">The reference model is calibrated for a US, seed-stage B2B software company. It has not been validated as a standard for other sectors or stages. The detail is in <a href="https://github.com/agshipley/Ladder/blob/main/STATE-OF-LADDER.md">State of Ladder</a>.</p>
+  </div>
+</section>
+
+<section class="section section--tint" id="board">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>How the board reads a company</h2>
+      <p>Each area becomes a tile with a verdict. Behind the verdict are the reasoning, the documents it relied on, and the specific elements that were expected and not found.</p>
+    </div>
+    <div class="split">
+      <div>
+        <table class="ledger">
+          <thead><tr><th scope="col">Verdict</th><th scope="col">What it means</th></tr></thead>
+          <tbody>
+            <tr><td><span class="pill pill--in">In place</span></td><td>Evidence found, with citations.</td></tr>
+            <tr><td><span class="pill pill--work">Needs work</span></td><td>It exists but falls short of the reference.</td></tr>
+            <tr><td><span class="pill pill--miss">Missing</span></td><td>Not there, and the ingest log confirms it was not simply missed.</td></tr>
+            <tr><td><span class="pill pill--unseen">We couldn't see it</span></td><td>The material may exist but was not ingested, so it is not scored as a gap.</td></tr>
+            <tr><td><span class="pill pill--na">Doesn't apply</span></td><td>The area is conditional and the condition is not met.</td></tr>
+          </tbody>
+        </table>
+        <p class="fineprint">The difference between Missing and We couldn't see it is deliberate. A board that reports a gap when the document was never uploaded loses trust quickly. Each board run carries a coverage disclosure stating what was and was not ingested. Other labels mark areas that are informational or held outside the record by policy.</p>
+        <div class="actions" style="margin-top:28px"><a class="btn btn--primary" href="demo.html">Walk through a sample board</a></div>
+      </div>
+      <div>
+        <p class="fb-note" style="margin-bottom:10px">One area from the sample board. Invented data.</p>
+        <div class="detail" id="example-detail"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="gaps">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>How a gap closes</h2>
+      <p>Gaps are not all the same kind. The useful question about any gap is what would have to happen for it to close.</p>
+    </div>
+    <div class="table-scroll">
+      <table class="ledger ledger--stack">
+        <thead><tr><th scope="col">What is missing</th><th scope="col">Example</th><th scope="col">What Ladder does</th><th scope="col">When the area turns green</th></tr></thead>
+        <tbody>
+          <tr><td class="k">A document</td><td class="eg" data-l="Example">There is no written definition of recurring revenue.</td><td data-l="What Ladder does">Drafts the document from the company's own material.</td><td data-l="When the area turns green">A person approves the draft and it enters the record.</td></tr>
+          <tr><td class="k">A system</td><td class="eg" data-l="Example">The pipeline lives in a spreadsheet.</td><td data-l="What Ladder does">Recommends the class of system and seeds its structure from existing data.</td><td data-l="When the area turns green">The system exists and the records have moved into it.</td></tr>
+          <tr><td class="k">A habit</td><td class="eg" data-l="Example">A review cadence is written down but never runs.</td><td data-l="What Ladder does">Provides the scaffold: a template, a checklist, a cadence.</td><td data-l="When the area turns green">Evidence that the practice runs appears in later material.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="fineprint">A generated policy that nobody follows is what the board exists to catch. A generated document turns an area green only where the document itself is the requirement.</p>
+    <p class="fineprint">Some documents contain a choice that only the company can make. Where a draft reaches one, it states the question, lists the candidate answers found in the company's documents, and marks it Decision required. The <a href="can-your-company-be-read.html">essay</a> treats this as a fourth kind of gap, the kind that closes when someone with authority decides.</p>
+  </div>
+</section>
+
+<section class="section section--tint" id="leverage">
+  <div class="wrap split">
+    <div class="lead-col">
+      <h2>What the company is ready to automate</h2>
+      <p>The menu has ten automation opportunities. Each is checked against the company's own board and a short set of intake questions, then marked available, not yet, pilot, or not offered.</p>
+      <p>These are three examples for the sample company, worked from the prerequisite mapping in the public repository.</p>
+    </div>
+    <ul class="menu" id="menu"></ul>
+  </div>
+</section>
+
+<section class="section" id="trust">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>How a company's material is handled</h2>
+    </div>
+    <ul class="points">
+      <li><b>One company per instance</b><span>Each company gets its own repository, database, and services. No shared system holds several companies' data.</span></li>
+      <li><b>Documents are evidence</b><span>Ingested material is treated as evidence. Ladder does not rewrite it on its own.</span></li>
+      <li><b>Generated material is labeled</b><span>Anything Ladder drafted is marked on the board, and the board can be limited to the company's own evidence.</span></li>
+      <li><b>A person approves every draft</b><span>Drafts are approved one at a time. Documents that need attorney or HR review cannot be finalized until that review is recorded.</span></li>
+      <li><b>Spend is capped</b><span>Batch runs carry an explicit dollar cap and stop at the cap.</span></li>
+      <li><b>The method is public</b><span>The reference model, criteria, templates, and code are in a <a href="https://github.com/agshipley/Ladder">public repository</a>. No customer documents or board runs are included.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section test" id="test">
+  <div class="wrap split">
+    <div class="lead-col">
+      <h2>The cold-read test</h2>
+      <p>Any company can take this test this week. Give everything the company has written to a competent stranger, or to a frontier model, for one hour. Allow no conversations. The written record is the only input. Then ask for five answers.</p>
+    </div>
+    <div>
+      <ol>
+        <li>What does this company sell, to whom, at what price, and why that price?</li>
+        <li>Walk a deal from first contact to cash. What are the stages, and what makes something a stage?</li>
+        <li>What did the company decide last quarter, and for what reasons?</li>
+        <li>What breaks in the first week if the most tenured operator quits?</li>
+        <li>Where is the pipeline's single source of truth?</li>
+      </ol>
+      <p class="after">Grade the stranger's answers against the founders' answers. That tells you how much of the company exists in readable form. Then grade the founders' answers against each other. That second number is usually the more expensive one. <a href="can-your-company-be-read.html">Read the essay this test comes from.</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section closing" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>See a board for your own company</h2>
+      <p class="lede">Ladder is deployed as a dedicated instance per company. It starts from the documents the company hands over.</p>
+      <div class="actions">
+        <a class="btn btn--primary" href="https://github.com/agshipley">Reach Andrew on GitHub</a>
+        <a class="btn btn--quiet" href="demo.html">See the demo first</a>
+      </div>
+      <p class="todo">Before launch: replace the GitHub link with a contact address or booking link.</p>
+    </div>
+    <div class="who">
+      <b>Who runs it</b>
+      Andrew Shipley founded Ladder in 2025. He is an operating executive for science and technology companies who has worked across deals, finance, compliance, and software. He is based in Los Angeles.
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <span>© 2026 Ladder. This site sets no cookies and runs no analytics.</span>
+    <nav aria-label="Footer">
+      <a href="demo.html">Demo</a>
+      <a href="can-your-company-be-read.html">Essay</a>
+      <a href="https://github.com/agshipley/Ladder">Repository</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="assets/sample.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
