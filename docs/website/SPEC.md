@@ -1,6 +1,6 @@
 # Ladder website: spec
 
-Version 1.1, 2026-12-11. Status: reviewed by Andrew ("good enough for now"), pushed, and published with GitHub Pages. The domain is `ladderai.co`, bought at Wix on 2026-12-11. The domain's records at Wix were pointed at GitHub on 2026-12-11. GitHub's own check of the domain had not passed yet when this was written, because the old records were still cached.
+Version 1.2, 2026-12-11. Status: reviewed by Andrew ("good enough for now"), pushed, and published with GitHub Pages. The domain is `ladderai.co`, bought at Wix on 2026-12-11. The domain's records at Wix were pointed at GitHub on 2026-12-11. At 13:51 Pacific the address did not load yet and GitHub's own check of the domain had not passed. The copy is due for a rewrite with Andrew. His critique and the state of the site are in `docs/website/COPY-HANDOFF.md`.
 
 ## 1. Purpose and reader
 
@@ -26,6 +26,9 @@ Everything is in `site/`. It is plain HTML, CSS and JavaScript with no framework
 | `assets/fonts/` | Spectral, Public Sans, IBM Plex Mono (all SIL Open Font License), served from the site itself |
 | `CNAME` | One line, `ladderai.co`. GitHub Pages reads it to know the site's own domain |
 | `.nojekyll` | Empty file. Tells GitHub Pages to serve the files as they are |
+| `robots.txt` | Allows all crawlers |
+
+Two helper scripts sit beside this spec and are not part of the site: `make-preview.py` builds the private preview copy, and `shoot.py` takes screenshots of the pages in a headless browser.
 
 The site makes no requests to third parties. It sets no cookies and runs no analytics, and the footer says so. If analytics are added later, the footer sentence has to change.
 
@@ -37,10 +40,9 @@ The site makes no requests to third parties. It sets no cookies and runs no anal
 | Three layers, verdict definitions, gap table, data-handling points, layer status | `README.md` and `STATE-OF-LADDER.md` in this repository, lightly reworded |
 | Menu examples | `leverage/MENU-CATALOG.md` and `leverage/RESOLVER-MAPPING.md`, applied by hand to the sample board (the resolver script was not run) |
 | Area ids and names | `board/display-names.ts`, with internal annotations removed |
-| "Who runs it" | Andrew's LinkedIn headline, as shown in the screenshot of 2026-12-11 |
 | Sample company findings, file names, figures | Invented for the site. Labeled as invented wherever they appear |
 
-New wording that has no source and needs Andrew's eye: the hero sentence, the section headings, the demo narration, and the bio.
+New wording that has no source and needs Andrew's eye: the hero sentence, the section headings, and the demo narration. Andrew rejected the hero sentence and the description of the memory layer on 2026-12-11.
 
 ## 4. Design
 
@@ -91,13 +93,14 @@ A custom domain is the only item that costs money. The first deployment can go o
 
 ## 8. Decisions that are Andrew's
 
-Decided on 2026-12-11: push to the public repository and host on GitHub Pages; domain `ladderai.co`; contact address `hello@ladderai.co`.
+Decided on 2026-12-11: push to the public repository and host on GitHub Pages; domain `ladderai.co`; contact address `hello@ladderai.co`; the site is built and hosted outside Wix, which holds only the domain.
+
+Andrew on 2026-12-11: "The constant foregrounding of me throughout the page is insane for a product driven company page (this isn't a consultancy)." The "Who runs it" block and the essay byline were removed the same day. Removing the byline was the build thread's choice and is open to overrule.
 
 Still open:
 
-1. The bio in "Who runs it" and the byline on the essay.
-2. Whether any client may be named. None is named now.
-3. Whether the `hello@ladderai.co` mailbox exists. The site links to it.
+1. Whether any client may be named. None is named now.
+2. Whether mail sent to `hello@ladderai.co` arrives. Andrew said the email is set up, and the domain carries Google Workspace mail records. No test message was sent.
 
 ## 9. Not built yet
 
