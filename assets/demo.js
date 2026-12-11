@@ -8,11 +8,11 @@
   if (!S || !U || !root) return;
 
   var STEPS = [
-    { t: "Connect", n: "Example Co. approved access to three of the places its knowledge lives. Ladder read them and built the brain. Three other sources are not connected yet, and the board will say so." },
-    { t: "The brain", n: "Anyone at Example Co. can now ask a question in Claude or ChatGPT and get an answer from the company's own material, with its sources. This answer shows more than was asked for. The company uses three definitions of contract value." },
-    { t: "The board", n: "Ladder reads the brain, function by function, against what a company at this stage should have in place. Select any area to see the verdict and the evidence behind it. The outlined areas show the main kinds of result." },
-    { t: "Closing a gap", n: "Metrics definitions is a missing document, so Ladder drafts it from Example Co.'s own material. The draft reaches a choice the company has never made and marks it Decision required." },
-    { t: "What changed", n: "Once the draft is approved, the document joins the brain and the area is read again on the next board run. The other two areas stay where they are until the system exists and the routine leaves a trail." }
+    { t: "Connect", n: "Ladder starts by learning the company. Example Co. approved access to three of the places its knowledge lives, and Ladder built the brain from them. Three other sources are not connected yet, and the board will say so." },
+    { t: "The brain", n: "With the brain connected, anyone at Example Co. can ask Claude or ChatGPT about the company and get an answer from its own material. This answer also shows why a brain is only the first stage. The company uses three definitions of contract value, and the brain cannot say which is right." },
+    { t: "What is missing", n: "Now Ladder does what a senior hire would do first. It reads the brain, function by function, against what a company at this stage should have in place. Select any area to see the verdict and the evidence. The outlined areas show the main kinds of result." },
+    { t: "Creating it", n: "Metrics definitions is missing, so Ladder drafts it from Example Co.'s own material. The draft reaches a choice the company has never made and marks it Decision required." },
+    { t: "What changed", n: "Once the draft is approved, the document joins the brain and the area is read again on the next board run. The other two areas stay where they are until the system exists and the routine leaves a trail. The board also decides what the company is ready to automate." }
   ];
   var MARKS = ["GTM-20", "GTM-11", "GTM-14", "ENG-03", "CAP-02"];
   var st = { step: 0, sel: "GTM-20", choice: null, approved: false };
@@ -116,6 +116,12 @@
       e(OPTIONS[st.choice].t.charAt(0).toLowerCase() + OPTIONS[st.choice].t.slice(1)) + ". The area is read again on the next board run. In this example it comes back In place.</p></div>" +
       '<div class="panel"><div class="move">' + U.pill("work") + '<span class="to">stays</span></div><h4>Pipeline system of record</h4><p>A drafted document cannot close this. It turns green when a pipeline system exists and the records have moved into it.</p></div>' +
       '<div class="panel"><div class="move">' + U.pill("work") + '<span class="to">stays</span></div><h4>Pipeline review and forecast cadence</h4><p>Ladder can supply the review template. The area turns green when dated review notes start appearing.</p></div></div>' +
+      '<div class="panel menu-card demo-menu"><div class="fb-head"><span class="fb-title">What Example Co. is ready to automate</span><span class="fb-note">Stage 3. A few items.</span></div><ul class="menu">' +
+      S.MENU.map(function (m) {
+        var refs = m.refs.map(function (id) { var a = S.byId[id]; return e(a.name) + " (" + U.label(a.state).toLowerCase() + ")"; }).join(", ");
+        return '<li><span class="m-name">' + e(m.name) + "</span><span>" + U.pill(m.tone, m.disposition) + '</span><span class="m-note">' + e(m.note) +
+          (refs ? '<span class="m-refs">' + refs + "</span>" : "") + "</span></li>";
+      }).join("") + "</ul></div>" +
       '<div class="panel endcap"><p>To see this on your own company, get in touch.</p><div class="actions">' +
       '<a class="btn btn--primary" href="index.html#contact">Get in touch</a><a class="btn btn--quiet" href="can-your-company-be-read.html">Read the essay</a></div></div>';
   }
