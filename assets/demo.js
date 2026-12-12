@@ -123,7 +123,7 @@
           (refs ? '<span class="m-refs">' + refs + "</span>" : "") + "</span></li>";
       }).join("") + "</ul></div>" +
       '<div class="panel endcap"><p>To see this on your own company, get in touch.</p><div class="actions">' +
-      '<a class="btn btn--primary" href="index.html#contact">Get in touch</a><a class="btn btn--quiet" href="can-your-company-be-read.html">Read the essay</a></div></div>';
+      '<a class="btn btn--primary" href="index.html#contact">Get in touch</a><a class="btn btn--quiet" href="docs.html">Read the documentation</a></div></div>';
   }
 
   var RENDER = [sources, record, board, draft, after];
