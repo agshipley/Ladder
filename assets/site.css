@@ -707,3 +707,26 @@ p { margin: 0; }
 .dom4 span { font-size: 15.5px; line-height: 1.45; color: var(--ink-2); }
 @media (max-width: 900px) { .dom4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .dom4 { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- footer (columns) ---------- */
+.site-foot .wrap { align-items: flex-start; gap: 28px 48px; }
+.foot-brand { display: grid; gap: 12px; }
+.foot-brand .brand { font-size: 17px; gap: 9px; }
+.foot-brand .brand img { width: 26px; height: 26px; }
+.foot-brand p { margin: 0; color: var(--ink-2); }
+.site-foot .foot-cols { display: flex; flex-wrap: wrap; gap: 28px 64px; }
+.foot-cols > div { display: grid; gap: 10px; align-content: start; min-width: 120px; }
+.foot-h { margin: 0 0 2px; font: 600 13px/1.3 var(--sans); color: var(--ink); }
+.site-foot a { text-decoration: none; }
+.site-foot a:hover { color: var(--ink); text-decoration: underline; }
+@media (max-width: 560px) { .site-foot .foot-cols { gap: 24px 40px; } }
+
+/* ---------- legal and join pages ---------- */
+.legal { padding-top: 28px; }
+.legal-body { max-width: 44em; font-size: 17px; line-height: 1.6; }
+.legal-body h2 { font: 600 21px/1.3 var(--sans); margin: 40px 0 12px; letter-spacing: -0.005em; }
+.legal-body ul { margin: 12px 0 0; padding-left: 22px; }
+.legal-body li + li { margin-top: 8px; }
+.legal-body .btn { margin-top: 8px; }
+.site-foot .foot-brand .brand { color: var(--ink); }
+.legal-body ul + p { margin-top: 1.05em; }
