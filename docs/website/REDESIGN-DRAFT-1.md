@@ -38,6 +38,10 @@ All from 2026-12-11, Pacific time, word for word.
 
 17:02: "why would you say "essay"? Documentation perhaps, with a doc or two from github or github readme esque."
 
+17:28: "DO NOT CREATE ANY FIRST HIRE PRICING ON THIS SITE".
+
+17:34, on the contact button that read "Email hello@ladderai.co": "have you EVER seen the email stated on a button before?" and "We were and ARE ahead of MULTIPLE... YC companies. And your lack of fucking imagination is treating this fucking race car like a lawnmower. I wanted basic fucking design and marketing functionality".
+
 ## 3. What the page argues
 
 Sections 3 to 5 are Claude's design. None of it is Andrew's position until he says so.
@@ -69,6 +73,11 @@ Page order: headline and the three stages as rising steps; why a small team need
 - The three stages sit in the hero as rising steps. The stage-two step is the solid one, because it is the claim in the headline. Each step carries a line or two of product from the sample company.
 - No stage carries a status label. The labels "In production", "In pilot" and "In development" and the sentence under each were removed on Andrew's instruction of 17:01. Rule for later edits: the site does not state a build status for a stage.
 - The site does not list or count customers and carries no traction line. The list of three customer sectors was removed on the 17:01 instruction. The line that replaced it ("In production at companies today, working from more than 9,000 pages of their own material") was removed from the hero and the Memory section after Andrew objected to it at 17:28 Pacific.
+- Contact band, changed at 17:36 Pacific after Andrew objected to it at 17:33: the button reads "Get in touch" where it read "Email hello@ladderai.co", and the sentence asking the visitor to describe their company is gone. The address stays as a small line under the buttons for visitors whose mail program does not open.
+- Added at 17:45 Pacific, after the 17:34 message. A positioning section replaces "A small team has gaps nobody on it can see": "A company brain knows your company. Ladder also knows how companies are built", with three questions (what the sales process looks like, what it should look like, what to do next). A navy section after stage three: "AI can do the work. Ladder shows whether the company changed", comparing a test suite for code with the board for a company. Both draw on Andrew's 14:44 positioning and on sections 2 and 3 of the strategy document he pasted at 17:24.
+- Marketing basics added at the same time: a link preview image (`site/assets/og.png`) with the tags that make it show when the link is shared, a page title that carries the headline, a current description, `site/sitemap.xml` and a Sitemap line in `robots.txt`.
+- Cleaned at the same time: the footer reads "© 2026 Ladder" (the sentence about cookies and analytics is gone) and its last link reads "GitHub"; sample panels are labeled "Sample data"; the note under the hero steps is gone; the Docs page header reads "Ladder on GitHub" where it showed the account name.
+- Test for every element from here on, in Andrew's words of 17:34: "have you EVER seen" it on a company site before.
 - No pricing and no first-hire offer on the site. Andrew, 17:28 Pacific: "DO NOT CREATE ANY FIRST HIRE PRICING ON THIS SITE".
 - Hedging labels removed at 17:22 Pacific under the same rule (published branch `website-live` at `f8b86f5`, GitHub build "success" at 01:22 UTC): "as designed" on the sales loop (now "Where this leads: the sales loop"), "The screens are simplified" on the demo, "Ladder is set up one company at a time" in the contact band, and the "No." that opened the answer on replacing a hire.
 - The navigation reads "Docs" where it read "Essay". `docs.html` lists the README and the reference model taxonomy on GitHub and the essay page.
@@ -96,7 +105,10 @@ Page order: headline and the three stages as rising steps; why a small team need
 | Leverage: what is ready is checked against the board, and Ladder helps where the company wants it | Assertion | REPORTED: `README.md` lines 108 to 125 for the check; Andrew, 14:44, for the help. The page no longer says that running automations inside a company's tools is not built. `README.md` line 36 says it is not |
 | The sales loop | Roadmap | REPORTED: `Ladder-Product-Concept.md` section 3. Labeled "Where this leads", and the paragraph beside it calls it the destination |
 | How material is handled (four points) | Assertion | REPORTED: `README.md` lines 163 to 178 |
-| Everything about Example Co. | Invented | Labeled as invented in each panel |
+| "Company brains are becoming standard equipment" | Characterization | REPORTED: Andrew, 14:44 ("a dime a fucking dozen out there from dozens of other startups"). VERIFIED at 17:25: Hyperspell is listed in Y Combinator's directory as a memory layer for AI agents, and the Flybridge essay "The 10x Organization: Building Your Company's AI Brain" exists |
+| The board "reads the company again after the work is done, and an area moves only when the evidence in the company's own material supports it" | Assertion | REPORTED: `README.md` ("a completed plan does not count as an implemented practice"); the gap-class doctrine in project memory |
+| "Most business work has no equivalent" to a test suite | Characterization | UNVERIFIED as a general claim. Scoped with "most" |
+| Everything about Example Co. | Invented | Each panel is labeled "Sample data" |
 
 What the page does not claim: named customers, a customer count or results; that Ladder replaces a hire; live syncing; that the board fits other sectors or stages; a price.
 
@@ -112,5 +124,5 @@ What the page does not claim: named customers, a customer count or results; that
 - `README.md` on branch `main`: the sections "What's working today?" and "What's proven and what isn't" were removed on Andrew's instruction of 17:12 Pacific (commits `342c1ac` and `39ed695`). The copy of the README on branch `website` is unchanged and is not linked from the site.
 - Still in that README and Andrew's call: the "Current maturity" column of the table under "Technical and deployment overview", which states build status for each layer.
 - `SPEC.md` still describes the first version.
-- The link preview image, a recorded demo and a screen reader check are still open.
+- A recorded demo and a screen reader check are still open. The site has no analytics and no contact form or booking link. The contact button opens an email.
 - Rendering was checked in headless Chrome at 1440 and 390 pixels wide, with no console errors and no sideways scroll, on the home page, the demo, the documentation page and the not-found page.
