@@ -108,7 +108,8 @@ What the page does not claim: named customers, a customer count or results; that
 
 ## 8. Not done
 
-- The two documents the Docs page links to on GitHub state build status. `README.md` has sections "What's working today?" and "What's proven and what isn't". Whether they should change is Andrew's call.
+- `README.md` on branch `main`: the sections "What's working today?" and "What's proven and what isn't" were removed on Andrew's instruction of 17:12 Pacific (commits `342c1ac` and `39ed695`). The copy of the README on branch `website` is unchanged and is not linked from the site.
+- Still in that README and Andrew's call: the "Current maturity" column of the table under "Technical and deployment overview", which states build status for each layer.
 - `SPEC.md` still describes the first version.
 - The link preview image, a recorded demo and a screen reader check are still open.
 - Rendering was checked in headless Chrome at 1440 and 390 pixels wide, with no console errors and no sideways scroll, on the home page, the demo, the documentation page and the not-found page.
