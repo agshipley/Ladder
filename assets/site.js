@@ -146,7 +146,7 @@
     var fnsEl = fx.querySelector("[data-fns]");
     var areasEl = fx.querySelector("[data-areas]");
     var fxRead = fx.querySelector("[data-readout]");
-    var curFn = 0, curArea = "GTM-20";
+    var curFn = 2, curArea = "OPS-01";
     var drawFx = function () {
       fnsEl.innerHTML = S.FUNCTIONS.map(function (f, i) {
         return '<button type="button" role="tab" aria-selected="' + (i === curFn) + '" data-fn="' + i + '"><span>' + esc(f.name) +
