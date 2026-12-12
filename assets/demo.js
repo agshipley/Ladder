@@ -8,11 +8,11 @@
   if (!S || !U || !root) return;
 
   var STEPS = [
-    { t: "Connect", n: "Ladder starts by learning the company. Example Co. approved access to three of the places its knowledge lives, and Ladder built the brain from them. Three other sources are not connected yet, and the board will say so." },
-    { t: "The brain", n: "With the brain connected, anyone at Example Co. can ask Claude or ChatGPT about the company and get an answer from its own material. This answer also shows why a brain is only the first stage. The company uses three definitions of contract value, and the brain cannot say which is right." },
+    { t: "Connect", n: "Ladder starts by learning the company. Example Co. approved access to three of the places where its knowledge lives, and Ladder built the brain from them. Three other sources are not yet connected, and Ladder will say so when it assesses the company." },
+    { t: "The brain", n: "With the brain connected, anyone at Example Co. can ask Claude or ChatGPT about the company and get an answer drawn from its own material. This answer also shows why a brain is only the first stage: the company uses three definitions of contract value, and the brain cannot say which is right." },
     { t: "What is missing", n: "Now Ladder does what a senior hire would do first. It reads the brain, function by function, against what a company at this stage should have in place. Select any area to see the verdict and the evidence. The outlined areas show the main kinds of result." },
-    { t: "Creating it", n: "Metrics definitions is missing, so Ladder drafts it from Example Co.'s own material. The draft reaches a choice the company has never made and marks it Decision required." },
-    { t: "What changed", n: "Once the draft is approved, the document joins the brain and the area is read again on the next board run. The other two areas stay where they are until the system exists and the routine leaves a trail. The board also decides what the company is ready to automate." }
+    { t: "Creating it", n: "Example Co. has no written metrics definitions, so Ladder drafts them from the company's own material. The draft reaches a choice the company has never made and marks it Decision required." },
+    { t: "What changed", n: "Once the draft is approved, the document joins the brain, and the area is read again the next time the board is run. The other two areas shown below stay where they are until the system exists and the routine leaves a record. The board also determines what the company is ready to automate." }
   ];
   var MARKS = ["GTM-20", "GTM-11", "GTM-14", "ENG-03", "CAP-02"];
   var st = { step: 0, sel: "GTM-20", choice: null, approved: false };
@@ -34,7 +34,7 @@
       return '<li class="' + (on ? "on" : "off") + '"><span class="s-name">' + e(s.name) + '</span><span class="s-what">' + e(s.what) +
         '</span><span class="s-st">' + (on ? U.pill("in", "Connected") + " " + s.count + " files" : U.pill("unseen", "Not connected")) + "</span></li>";
     }).join("") + "</ul></div>" +
-      '<p class="under">' + S.documents + " documents are in the brain. Where the evidence for an area would sit in a source that is not connected, the board reports that it could not see it and leaves the area unscored.</p>";
+      '<p class="under">' + S.documents + " documents are in the brain. When the evidence for an area would be in a source that is not connected, Ladder says it could not see the area and leaves it unscored.</p>";
   }
 
   function record() {
@@ -45,7 +45,7 @@
         return '<li><span class="v">' + e(a.value) + '</span><span class="b">' + e(a.basis) + '</span><span class="cite">' +
           '<span class="chip">' + e(a.doc) + ", " + e(a.where) + "</span></span></li>";
       }).join("") + "</ul><p>" + e(q.close) + "</p></div></div>" +
-      '<p class="under">All three citations are accurate. They show that each document was read faithfully. They cannot show which document describes the company.</p>';
+      '<p class="under">All three citations are accurate. Accurate citations show that each document was read faithfully, but they cannot show which document describes the company.</p>';
   }
 
   function board() {
@@ -90,7 +90,7 @@
       chips(["Model v5 FINAL v2.xlsx"]) + "</div>" +
       '<div class="panel checks"><h4>Checks on this draft</h4><ol>' +
       "<li><span>Outline follows the fixed template<small>All four required sections are present.</small></span></li>" +
-      "<li><span>Citations are true<small>Every quoted attribution appears word for word in its source.</small></span></li>" +
+      "<li><span>Citations are true<small>Every quotation appears word for word in its source.</small></span></li>" +
       "<li><span>Structure and authority review<small>Passed.</small></span></li>" +
       "<li><span>Blind review<small>A reviewer with no other context read it as the person who would receive it.</small></span></li>" +
       '<li class="' + (st.approved ? "" : "wait") + '"><span>Human approval<small>' +
@@ -113,16 +113,16 @@
       "<div><b><span class=\"was\">" + c.miss + "</span>" + (c.miss - 1) + "</b><span>areas missing</span></div></div>" +
       '<div class="outcomes">' +
       '<div class="panel"><div class="move">' + U.pill("miss") + '<span class="to">becomes</span>' + U.pill("in") + "</div><h4>Metrics definitions</h4><p>The approved document is now part of the brain, with contract value defined as " +
-      e(OPTIONS[st.choice].t.charAt(0).toLowerCase() + OPTIONS[st.choice].t.slice(1)) + ". The area is read again on the next board run. In this example it comes back In place.</p></div>" +
+      e(OPTIONS[st.choice].t.charAt(0).toLowerCase() + OPTIONS[st.choice].t.slice(1)) + ". The area is read again the next time the board is run, and in this example it comes back In place.</p></div>" +
       '<div class="panel"><div class="move">' + U.pill("work") + '<span class="to">stays</span></div><h4>Pipeline system of record</h4><p>A drafted document cannot close this. It turns green when a pipeline system exists and the records have moved into it.</p></div>' +
       '<div class="panel"><div class="move">' + U.pill("work") + '<span class="to">stays</span></div><h4>Pipeline review and forecast cadence</h4><p>Ladder can supply the review template. The area turns green when dated review notes start appearing.</p></div></div>' +
-      '<div class="panel menu-card demo-menu"><div class="fb-head"><span class="fb-title">What Example Co. is ready to automate</span><span class="fb-note">Stage 3. A few items.</span></div><ul class="menu">' +
+      '<div class="panel menu-card demo-menu"><div class="fb-head"><span class="fb-title">What Example Co. is ready to automate</span><span class="fb-note">Stage 3, a few examples</span></div><ul class="menu">' +
       S.MENU.map(function (m) {
         var refs = m.refs.map(function (id) { var a = S.byId[id]; return e(a.name) + " (" + U.label(a.state).toLowerCase() + ")"; }).join(", ");
         return '<li><span class="m-name">' + e(m.name) + "</span><span>" + U.pill(m.tone, m.disposition) + '</span><span class="m-note">' + e(m.note) +
           (refs ? '<span class="m-refs">' + refs + "</span>" : "") + "</span></li>";
       }).join("") + "</ul></div>" +
-      '<div class="panel endcap"><p>To see this on your own company, get in touch.</p><div class="actions">' +
+      '<div class="panel endcap"><p>To see Ladder at work on your own company, get in touch.</p><div class="actions">' +
       '<a class="btn btn--primary" href="./#contact">Book a demo</a><a class="btn btn--quiet" href="docs.html">Read the documentation</a></div></div>';
   }
 

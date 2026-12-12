@@ -31,8 +31,8 @@
       ["GTM-17", "Win/loss and churn-reason capture", "miss", "Closed-lost deals carry no recorded reason. No churn notes were found."],
       ["GTM-18", "Onboarding and success milestones", "work", "A customer kickoff checklist exists. No milestones define when a customer counts as onboarded."],
       ["GTM-19", "Support handling", "unseen", "Support runs in Slack, which is not connected. This area is not scored."],
-      ["GTM-20", "Metrics definitions", "miss", "No document defines recurring revenue, the contents of CAC, or how retention is computed."],
-      ["GTM-21", "KPI tracking", "work", "Monthly board slides report revenue and pipeline. The figures change definition between months."],
+      ["GTM-20", "Metrics definitions", "miss", "No document defines recurring revenue, what counts toward CAC, or how retention is computed."],
+      ["GTM-21", "KPI tracking", "work", "Monthly board slides report revenue and pipeline. The definitions behind the figures change from month to month."],
       ["GTM-22", "Segmented targets and funnel model", "work", "Quarterly targets exist as a single company number. They are not broken down by segment or funnel stage."]
     ]},
     { key: "LEGAL", name: "Legal", areas: [
@@ -80,7 +80,7 @@
     ]},
     { key: "PEOPLE", name: "People", areas: [
       ["PEOPLE-01", "Talent acquisition and retention", "in", "Role descriptions, an interview plan, and offer templates are in use."],
-      ["PEOPLE-02", "Compensation", "work", "Salary bands exist for engineering. Other functions are set case by case."],
+      ["PEOPLE-02", "Compensation", "work", "Salary bands exist for engineering. Pay in other functions is set case by case."],
       ["PEOPLE-03", "Onboarding", "miss", "No onboarding plan or checklist was found."],
       ["PEOPLE-04", "Performance and feedback", "work", "A review template exists. Completed reviews were found for one of the last three cycles."],
       ["PEOPLE-05", "Org design and structure", "in", "A current org chart shows reporting lines for every role."],
@@ -127,20 +127,20 @@
   /* Full detail for the areas the demo walks through. */
   var DETAIL = {
     "GTM-20": {
-      found: "No document defines recurring revenue, what is counted inside CAC, or how net and gross retention are computed. Three different figures for average contract value appear in the brain. Each rests on a different definition that is never stated.",
+      found: "No document defines recurring revenue, what counts toward CAC, or how net and gross retention are computed. Three different figures for average contract value appear in the brain. Each rests on a different definition that is never stated.",
       sources: ["Board Deck 2026-01.pdf", "Pricing and packaging.xlsx", "Model v5 FINAL v2.xlsx"],
-      expected: ["A definition of recurring revenue", "What is counted inside CAC", "How net and gross revenue retention are computed"],
+      expected: ["A definition of recurring revenue", "What counts toward CAC", "How net and gross revenue retention are computed"],
       kind: "A document, with a decision inside it",
       does: "Ladder drafts the definitions from the company's own material and marks the open choice as Decision required.",
       green: "A person approves the draft and it joins the brain.",
       action: true
     },
     "GTM-11": {
-      found: "The pipeline is maintained by hand in a spreadsheet. Deals, stages, and owners are recorded. Two copies of the file exist and nothing in the brain shows which is current. No written rule says who follows up when a new lead arrives.",
+      found: "The pipeline is maintained by hand in a spreadsheet that records deals, stages and owners. Two copies of the file exist, and nothing in the brain shows which is current. No written rule says who follows up when a new lead arrives.",
       sources: ["Model v5 FINAL v2.xlsx", "Model v5 FINAL.xlsx"],
       expected: ["One view of every active deal with stage, owner, value, and next step", "A defined path for incoming leads"],
       kind: "A system",
-      does: "Ladder recommends the class of system and seeds its structure from the spreadsheet.",
+      does: "Ladder recommends the kind of system and lays out its structure from the spreadsheet.",
       green: "The system exists and the records have moved into it."
     },
     "GTM-14": {
@@ -148,7 +148,7 @@
       sources: ["Sales Kickoff 2026.pdf"],
       expected: ["Dated notes from pipeline reviews", "A recurring review record"],
       kind: "A routine",
-      does: "Ladder supplies the scaffold: a review template, a checklist, and a cadence.",
+      does: "Ladder supplies a review template, a checklist and a cadence.",
       green: "Dated review notes start appearing in material added to the brain later."
     },
     "ENG-03": {
@@ -186,12 +186,12 @@
       { value: "$41,500", basis: "Annual recurring list price, before discounts", where: "Summary tab", doc: "Pricing and packaging.xlsx" },
       { value: "$36,200", basis: "Annual recurring revenue booked on the 27 closed-won deals", where: "computed from the Deals tab", doc: "Model v5 FINAL v2.xlsx" }
     ],
-    close: "The three sources define contract value differently. Nothing in your documents says which definition the company uses."
+    close: "The three sources define contract value differently, and nothing in your documents says which definition the company uses."
   };
 
   var MENU = [
     { name: "Meeting and call capture", disposition: "Available", tone: "in",
-      note: "Calls can go into the brain now. Syncing them to a CRM waits on a pipeline system of record.", refs: [] },
+      note: "Calls can go into the brain now, but syncing them to a CRM waits on a pipeline system of record.", refs: [] },
     { name: "Bill payment and ledger sync", disposition: "Available", tone: "in",
       note: "Both areas it depends on are in place.", refs: ["FIN-01", "OPS-07"] },
     { name: "Inbound lead handling", disposition: "Not yet", tone: "work",
@@ -203,24 +203,24 @@
     { tab: "Find", q: "What should I know before my board meeting tomorrow?",
       lead: "Three things have changed since the January deck, and one of them contradicts it.",
       rows: [
-        { main: "Revenue is ahead of plan", sub: "October closed at $84,000, up 6% on September", src: ["Monthly P&L 2026-10.xlsx", "Board Deck 2026-01.pdf, slide 4"] },
-        { main: "Your largest account is up for renewal", sub: "Corvane renews January 15, and either side can give notice until November 16", src: ["Corvane MSA 2025.pdf, section 9"] },
-        { main: "The deck and the model disagree on contract value", sub: "the deck says $48,000 and the model computes $36,200 from the 27 closed deals", src: ["Board Deck 2026-01.pdf, slide 9", "Model v5 FINAL v2.xlsx"] }
+        { main: "Revenue is ahead of plan.", sub: "October closed at $84,000, up 6% from September.", src: ["Monthly P&L 2026-10.xlsx", "Board Deck 2026-01.pdf, slide 4"] },
+        { main: "Your largest account is up for renewal.", sub: "Corvane renews January 15, and either side can give notice until November 16.", src: ["Corvane MSA 2025.pdf, section 9"] },
+        { main: "The deck and the model disagree on contract value.", sub: "The deck says $48,000, and the model computes $36,200 from the 27 closed deals.", src: ["Board Deck 2026-01.pdf, slide 9", "Model v5 FINAL v2.xlsx"] }
       ],
-      close: "Settle the contract value definition before the meeting. A director who reads both documents will ask." },
+      close: "Settle the definition of contract value before the meeting. A director who reads both documents will ask." },
     { tab: "Connect", q: "Which of our customers should we be worried about, and why?",
       lead: "Two accounts show warning signs across contracts, invoices and onboarding records.",
       rows: [
-        { main: "Pellam Health", sub: "renews February 28, paid its last two invoices late and never finished onboarding", src: ["Pellam order form 2025.pdf", "QuickBooks, receivables aging", "Pellam kickoff checklist.docx"] },
-        { main: "Mapleridge Supply", sub: "renews March 20, and its amendment cut the seat count by a third", src: ["Mapleridge MSA and amendment 1.pdf"] },
-        { main: "Corvane Logistics looks healthy", sub: "largest account, onboarding complete, published case study", src: ["Corvane kickoff checklist.docx", "Case study, Corvane.pdf"] }
+        { main: "Pellam Health", sub: "renews February 28, paid its last two invoices late and never finished onboarding.", src: ["Pellam order form 2025.pdf", "QuickBooks, receivables aging", "Pellam kickoff checklist.docx"] },
+        { main: "Mapleridge Supply", sub: "renews March 20, and its amendment cut the seat count by a third.", src: ["Mapleridge MSA and amendment 1.pdf"] },
+        { main: "Corvane Logistics", sub: "looks healthy. It is the largest account, its onboarding is complete and its case study is published.", src: ["Corvane kickoff checklist.docx", "Case study, Corvane.pdf"] }
       ],
       close: "Start with Pellam. The customer notes name no owner for the account." },
     { tab: "Draft", q: "Draft next quarter's operating plan from our budget, our roadmap and what we told the board.",
-      lead: "Here is a first draft. It joins the October board deck, the budget and the product roadmap.",
+      lead: "Here is a first draft, built from the October board deck, the budget and the product roadmap.",
       draft: "Q1 operating plan. Three commitments to the board are still open: a SOC 2 report by March, two engineering hires and a pricing change. The budget covers both hires. The roadmap puts the pricing change behind the billing rebuild, and nobody is assigned to the rebuild until the second hire starts. Recommended order: hire first, rebuild billing second, change pricing third.",
       src: ["Board Deck 2026-10.pdf", "Budget 2026.xlsx", "Product roadmap (Notion)", "Monthly P&L 2026-10.xlsx"],
-      close: "No document names an owner for the SOC 2 work. The plan marks it as unassigned." }
+      close: "No document names an owner for the SOC 2 work, so the plan marks it as unassigned." }
   ];
 
   var areas = [];
