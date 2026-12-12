@@ -29,6 +29,8 @@ Those aren't interchangeable problems. A missing talk track may be addressed wit
 
 The [worked GTM scenario](Ladder-Product-Concept.md#3-a-worked-example-maturing-a-gtm-function) explains this progression. It is illustrative, not a customer case study.
 
+---
+
 ## Technical and deployment overview
 
 Ladder is a **company-specific diagnostic and remediation system**, not a generic chatbot over documents. Its principal engineering is in the operational reference model, evidence classification, gap-specific remediation, and the controls around generated work. Parsing, embeddings, storage, and MCP serving deliberately use established components.
