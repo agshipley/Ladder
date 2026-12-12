@@ -16,8 +16,8 @@ import sys
 SEARCH = {
     "index.html": "Draft of the Ladder company website. The home page opens on a large headline about the senior hires a small company lacks, with three product stages drawn as rising steps: Ladder learns the company, tells it what it should have and helps create it, and helps automate what is ready. Sections follow for each stage with a sample company brain, a maturity board explored function by function, and an automation menu, then common questions and a contact band.",
     "demo.html": "Five-step clickable product demo for Ladder on an invented sample company. A viewer steps through connected sources, a question answered from the company brain with its sources, a maturity board of tiles showing what is missing, a drafted document with a decision to make, and what changed afterwards including an automation menu.",
-    "docs.html": "Documentation page for Ladder. It lists where to read how the product works: the overview and the reference model on GitHub, and a background essay on the site.",
-    "can-your-company-be-read.html": "The essay Can Your Company Be Read?, set as a long-form article page with serif type, footnotes and a link to the Ladder demo.",
+    "docs.html": "Documentation page for Ladder. It lists where to read how the product works: the overview and the reference model on GitHub, and the method.",
+    "can-your-company-be-read.html": "Can Your Company Be Read?, the argument behind Ladder, set as a long-form article page with serif type, footnotes and a link to the Ladder demo.",
 }
 FONTS = '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Sans:wght@400;500;600;700&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&display=swap">'
 
