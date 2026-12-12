@@ -68,7 +68,8 @@ Page order: headline and the three stages as rising steps; why a small team need
 - Light hero. The blue hero of draft 1 and the navy hero of draft 2 are gone. Navy remains only on the contact band.
 - The three stages sit in the hero as rising steps. The stage-two step is the solid one, because it is the claim in the headline. Each step carries a line or two of product from the sample company.
 - No stage carries a status label. The labels "In production", "In pilot" and "In development" and the sentence under each were removed on Andrew's instruction of 17:01. Rule for later edits: the site does not state a build status for a stage.
-- The site does not list or count customers. The list of three customer sectors was removed on the same instruction. The one proof line is count-free.
+- The site does not list or count customers and carries no traction line. The list of three customer sectors was removed on the 17:01 instruction. The line that replaced it ("In production at companies today, working from more than 9,000 pages of their own material") was removed from the hero and the Memory section after Andrew objected to it at 17:28 Pacific.
+- No pricing and no first-hire offer on the site. Andrew, 17:28 Pacific: "DO NOT CREATE ANY FIRST HIRE PRICING ON THIS SITE".
 - Hedging labels removed at 17:22 Pacific under the same rule (published branch `website-live` at `f8b86f5`, GitHub build "success" at 01:22 UTC): "as designed" on the sales loop (now "Where this leads: the sales loop"), "The screens are simplified" on the demo, "Ladder is set up one company at a time" in the contact band, and the "No." that opened the answer on replacing a hire.
 - The navigation reads "Docs" where it read "Essay". `docs.html` lists the README and the reference model taxonomy on GitHub and the essay page.
 - The board is shown as a function explorer: eleven functions on the left, each with its row of small squares, and the chosen function's areas on the right. The number 83 is not in any visible text.
@@ -92,7 +93,6 @@ Page order: headline and the three stages as rising steps; why a small team need
 | Setup asks the company to approve access and add a connector | Commitment | RULED by Andrew, 14:24 |
 | New material is added "on a schedule you set" | Commitment | RULED by Andrew, 14:24 |
 | "Plenty of products stop there" | Characterization | REPORTED: Andrew, 14:44 |
-| "In production at companies today, working from more than 9,000 pages of their own material" | Assertion and figure | "Running at companies" is REPORTED: Andrew, 14:24. The figure is VERIFIED 2026-12-11 at 17:03 Pacific: `get_brain_identity` returned 4,443 pages for vv-instance and 4,992 for RG-Ladder, 9,435 together |
 | Leverage: what is ready is checked against the board, and Ladder helps where the company wants it | Assertion | REPORTED: `README.md` lines 108 to 125 for the check; Andrew, 14:44, for the help. The page no longer says that running automations inside a company's tools is not built. `README.md` line 36 says it is not |
 | The sales loop | Roadmap | REPORTED: `Ladder-Product-Concept.md` section 3. Labeled "Where this leads", and the paragraph beside it calls it the destination |
 | How material is handled (four points) | Assertion | REPORTED: `README.md` lines 163 to 178 |
