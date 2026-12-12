@@ -29,16 +29,6 @@ Those aren't interchangeable problems. A missing talk track may be addressed wit
 
 The [worked GTM scenario](Ladder-Product-Concept.md#3-a-worked-example-maturing-a-gtm-function) explains this progression. It is illustrative, not a customer case study.
 
-## What's working today?
-
-The memory layer operates in production company instances. The maturity board has been exercised across the complete 83-area model against a real company corpus, with human adjudication. Evidence-grounded drafting, citation validation, independent review, human approval, and the automation-readiness resolver are implemented.
-
-**Live closed-loop automations inside third-party business applications are the next major development stage**, not an already-deployed capability.
-
-The objective isn't to produce more documents. It's to help a company understand its actual operating capabilities—and systematically improve them.
-
----
-
 ## Technical and deployment overview
 
 Ladder is a **company-specific diagnostic and remediation system**, not a generic chatbot over documents. Its principal engineering is in the operational reference model, evidence classification, gap-specific remediation, and the controls around generated work. Parsing, embeddings, storage, and MCP serving deliberately use established components.
@@ -202,20 +192,6 @@ Three of its seams are stated openly:
 
 Start with [`reference-model/TAXONOMY.md`](reference-model/TAXONOMY.md) and
 [`reference-model/CRITERIA-SCHEMA.yaml`](reference-model/CRITERIA-SCHEMA.yaml).
-
----
-
-## What's proven and what isn't
-
-| Layer | Status |
-|---|---|
-| **Memory** | Built and running in production on live company instances. |
-| **Maturity** | Built. The full 83-area board has been run end to end against a real company corpus, with human adjudication of the results. The draft pipeline, review lifecycle and blind gate are in place. |
-| **Leverage** | The menu and its board-qualified resolver are built. Live automation loops in a company's own tools are the next rung: a hard systems-integration problem, and the least-tested part of the design. They are the next stage of work. |
-
-Precision is the hard part of the maturity layer: telling a real absence apart from a document
-that simply wasn't ingested. Coverage disclosure, the ingest-log check and the separate
-"we couldn't see it" state all exist to keep false alarms off the board.
 
 ---
 
