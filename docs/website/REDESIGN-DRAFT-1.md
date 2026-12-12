@@ -103,7 +103,7 @@ Page order: headline and the three stages as rising steps; why a small team need
 | Where the list comes from: law, standard documents, practitioner methods, security frameworks, tested against a real company's documents | Assertion | REPORTED: `reference-model/RESEARCH-PROTOCOL.md` section 2; `reference-model/gtm/BRIEF.md` section 1; `README.md` lines 184 to 199 |
 | Written for seed-stage B2B software companies in the United States | Boundary | REPORTED: `reference-model/TAXONOMY.md` header; `README.md` line 53 |
 | What a draft goes through (four steps) | Assertion | REPORTED: `reference-model/GENERATION-STANDARD.md`; `README.md` lines 129 to 159 |
-| The brain is built from Drive, Notion, Slack, email, meeting transcripts and AI chat history | Assertion | REPORTED: `remote-ingestion-demo-protocol.md`; project memory. Not checked against each instance |
+| The brain is built from Drive, Notion, Slack, HubSpot or another CRM, email, meeting transcripts and AI chat history | Assertion | REPORTED: `remote-ingestion-demo-protocol.md`; project memory. Not checked against each instance. "HubSpot or another CRM" added at 18:33 Pacific on Andrew's instruction of 18:31 ("add hubspot/crm to this") |
 | Setup asks the company to approve access and add a connector | Commitment | RULED by Andrew, 14:24 |
 | New material is added "on a schedule you set" | Commitment | RULED by Andrew, 14:24 |
 | "Plenty of products stop there" | Characterization | REPORTED: Andrew, 14:44 |
