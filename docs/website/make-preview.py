@@ -4,7 +4,8 @@ Usage: python3 docs/website/make-preview.py site /path/to/empty/output/folder
 
 The preview differs from the published site in two ways. Fonts load from
 Google Fonts, because an artifact cannot carry the font files. Each page gets
-a one-line description that the artifact viewer asks for. Nothing else changes.
+a one-line description that the artifact viewer asks for. Links to the home page name
+index.html, because the viewer does not serve a folder address. Nothing else changes.
 The published site is never built from this output.
 """
 import pathlib
@@ -33,12 +34,15 @@ def main(src, out):
         if marker not in html:
             sys.exit(name + ": viewport line not found")
         html = html.replace(marker, marker + '<meta name="claude:search" content="' + text + '">\n', 1)
+        html = html.replace('href="./#', 'href="index.html#').replace('href="./"', 'href="index.html"')
         (out / name).write_text(html, encoding="utf-8")
     css = (src / "assets" / "site.css").read_text(encoding="utf-8")
     css = "".join(line for line in css.splitlines(keepends=True) if not line.startswith("@font-face"))
     (out / "assets" / "site.css").write_text(css, encoding="utf-8")
-    for name in ("site.js", "demo.js", "sample.js", "logo.svg"):
+    for name in ("site.js", "sample.js", "logo.svg"):
         shutil.copyfile(src / "assets" / name, out / "assets" / name)
+    demo = (src / "assets" / "demo.js").read_text(encoding="utf-8").replace('href="./#', 'href="index.html#')
+    (out / "assets" / "demo.js").write_text(demo, encoding="utf-8")
 
 
 if __name__ == "__main__":
