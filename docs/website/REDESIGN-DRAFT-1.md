@@ -1,6 +1,6 @@
 # Ladder website: redesign, draft 3
 
-Written 2026-12-11 by the copy thread. This file replaces the notes on drafts 1 and 2, which Andrew rejected. Status: a draft for Andrew to review. It is not published. The live site is still commit `7dd069c`.
+Written 2026-12-11 by the copy thread. This file replaces the notes on drafts 1 and 2, which Andrew rejected. Status: published. Andrew reviewed the preview at 17:01 Pacific, ordered two changes and the Documentation page, and ordered it pushed. Branch `website` is at `6bd3b8d` and the published branch `website-live` is at `e9c1ccb`.
 
 Tags: VERIFIED means a file was read or a call was made in this thread, and the evidence is named. REPORTED means it comes from a document or from Andrew. UNVERIFIED means it was not checked.
 
@@ -8,11 +8,11 @@ Tags: VERIFIED means a file was read or a call was made in this thread, and the 
 
 | Item | State |
 |---|---|
-| Files | Local branch `redesign-draft-1` in a clone of `agshipley/Ladder`, cut from `website` at `e760720`. Not pushed. This thread was refused push access to the repository |
+| Files | Pushed to branch `website` of `agshipley/Ladder` at `6bd3b8d`, on top of the build thread's `318a002`. Push access was refused at 14:20 and granted at 17:05 after Andrew's instruction |
 | Private preview | `https://claude.ai/artifact/5VAkbBTcGCt5FUNXNEyuGx` ("Ladder website, redesign draft 1", slug `245363c9-ee19-421c-ba5e-32769d5d0e9d`). The earlier preview "Ladder website draft" was left alone and still matches the live site |
-| Changed files | `site/index.html` (rewritten), `site/assets/site.css`, `site/assets/site.js`, `site/assets/sample.js`, `site/assets/demo.js`, `site/demo.html`, the font preload line in `site/404.html` and `site/can-your-company-be-read.html`, `docs/website/make-preview.py` |
+| Changed files | `site/index.html` (rewritten), `site/assets/site.css`, `site/assets/site.js`, `site/assets/sample.js`, `site/assets/demo.js`, `site/demo.html`, `site/docs.html` (new), the font preload line and the navigation label in `site/404.html` and `site/can-your-company-be-read.html`, `docs/website/make-preview.py` |
 | Fonts | `instrument-sans-latin-wght-normal.woff2` added to `site/assets/fonts/` (SIL Open Font License, from the `@fontsource-variable/instrument-sans` package). `public-sans-latin-wght-normal.woff2` removed |
-| Essay page | The essay text is unchanged. VERIFIED: `git diff 7ebc684 -- site/can-your-company-be-read.html` shows one changed line, the font preload |
+| Essay page | The essay text is unchanged. VERIFIED: `git diff 7ebc684 -- site/can-your-company-be-read.html` shows three changed lines: the font preload and the two navigation links that read "Essay" and now read "Docs" |
 
 ## 2. What Andrew said
 
@@ -34,6 +34,10 @@ All from 2026-12-11, Pacific time, word for word.
 
 14:49: "I want the entire fucking website to SING when I get back. You've got an hour, use the fucking time. DO NOT CUT CORNERS. DO NOT RUSH. DO NOT RELY ON YOUR OWN ASSUMPTIONS. THINK, DESIGN, RESEARCH, DRAW ON EXAMPLES."
 
+17:01, on the preview: "I can see some obvious issues here. Why are you advertising that certain functions are in pilot? Why would you advertise that we have only a few customers? Otherwise I think you're on the right track. With that said, I want this done, NOW."
+
+17:02: "why would you say "essay"? Documentation perhaps, with a doc or two from github or github readme esque."
+
 ## 3. What the page argues
 
 Sections 3 to 5 are Claude's design. None of it is Andrew's position until he says so.
@@ -42,7 +46,7 @@ Sections 3 to 5 are Claude's design. None of it is Andrew's position until he sa
 2. It does that in three stages, and each runs on the one before. The stages are named for what Ladder does: it learns the company, it tells the company what it should have and helps create it, it helps automate what is ready.
 3. The brain is stage one. The page says it is essential, says what it does for the AI tools a team already uses, and says that on its own it only answers what it is asked.
 4. Stage two is the centerpiece. The board is shown by function. A visitor picks a function and sees its areas and what is missing.
-5. Stage three is presented as where the product is going, with one sentence on what runs today.
+5. Stage three is presented as what Ladder helps a company automate, with the sales loop labeled as designed.
 
 Page order: headline and the three stages as rising steps; why a small team needs this; one section per stage; how material is handled; questions founders ask; the cold-read test; contact.
 
@@ -62,10 +66,12 @@ Page order: headline and the three stages as rising steps; why a small team need
 ## 5. Design decisions
 
 - Light hero. The blue hero of draft 1 and the navy hero of draft 2 are gone. Navy remains only on the contact band.
-- The three stages sit in the hero as rising steps. Fill follows the board's grammar: solid for in production, washed for in pilot, outline for in development. Each step carries one line of product from the sample company.
+- The three stages sit in the hero as rising steps. The stage-two step is the solid one, because it is the claim in the headline. Each step carries a line or two of product from the sample company.
+- No stage carries a status label. The labels "In production", "In pilot" and "In development" and the sentence under each were removed on Andrew's instruction of 17:01. Rule for later edits: the site does not state a build status for a stage.
+- The site does not list or count customers. The list of three customer sectors was removed on the same instruction. The one proof line is count-free.
+- The navigation reads "Docs" where it read "Essay". `docs.html` lists the README and the reference model taxonomy on GitHub and the essay page.
 - The board is shown as a function explorer: eleven functions on the left, each with its row of small squares, and the chosen function's areas on the right. The number 83 is not in any visible text.
 - Typeface: Instrument Sans for the page. Spectral stays for the essay page and the cold-read questions. IBM Plex Mono stays for file names.
-- Status appears once per stage, as a tag and one sentence.
 - The essay quotation that draft 1 used in the Memory section is removed.
 - A questions section answers the four objections a founder is most likely to raise.
 - Demo: steps are Connect, The brain, What is missing, Creating it, What changed. The last step now shows the automation menu.
@@ -85,15 +91,13 @@ Page order: headline and the three stages as rising steps; why a small team need
 | Setup asks the company to approve access and add a connector | Commitment | RULED by Andrew, 14:24 |
 | New material is added "on a schedule you set" | Commitment | RULED by Andrew, 14:24 |
 | "Plenty of products stop there" | Characterization | REPORTED: Andrew, 14:44 |
-| In production at a television production company, a professional community business and a creative studio | Assertion | REPORTED: Andrew, 14:04, names the three clients. The sector words come from project memory and the AbrainOAG page on TBC. No client is named. Describing them by sector is Claude's choice and is open to overrule |
-| Two of the brains hold more than 9,000 pages between them | Figure | VERIFIED 2026-12-11: `get_brain_identity` returned 4,443 pages for vv-instance and 4,992 for RG-Ladder |
-| Maturity is in pilot; the full board has been run on a real company's material with a person reviewing | Assertion | REPORTED: `README.md` lines 34 and 213 |
-| Leverage: what is ready is checked against the board; running automations inside a company's tools is next | Assertion and commitment | REPORTED: `README.md` lines 36 and 108 to 125 |
+| "In production at companies today, working from more than 9,000 pages of their own material" | Assertion and figure | "Running at companies" is REPORTED: Andrew, 14:24. The figure is VERIFIED 2026-12-11 at 17:03 Pacific: `get_brain_identity` returned 4,443 pages for vv-instance and 4,992 for RG-Ladder, 9,435 together |
+| Leverage: what is ready is checked against the board, and Ladder helps where the company wants it | Assertion | REPORTED: `README.md` lines 108 to 125 for the check; Andrew, 14:44, for the help. The page no longer says that running automations inside a company's tools is not built. `README.md` line 36 says it is not |
 | The sales loop | Roadmap | REPORTED: `Ladder-Product-Concept.md` section 3. Labeled "as designed" |
 | How material is handled (four points) | Assertion | REPORTED: `README.md` lines 163 to 178 |
 | Everything about Example Co. | Invented | Labeled as invented in each panel |
 
-What the page does not claim: named customers or results; automations running inside any company's tools; that Ladder replaces a hire; live syncing; that the board fits other sectors or stages; a price.
+What the page does not claim: named customers, a customer count or results; that Ladder replaces a hire; live syncing; that the board fits other sectors or stages; a price.
 
 ## 7. Open, and Andrew's call
 
@@ -104,7 +108,7 @@ What the page does not claim: named customers or results; automations running in
 
 ## 8. Not done
 
-- Not pushed and not published. To publish: push this branch to `website`, then the two pushes in `COPY-HANDOFF.md` section 6.
+- The two documents the Docs page links to on GitHub state build status. `README.md` has sections "What's working today?" and "What's proven and what isn't". Whether they should change is Andrew's call.
 - `SPEC.md` still describes the first version.
 - The link preview image, a recorded demo and a screen reader check are still open.
-- Rendering was checked in headless Chrome at 1440 and 390 pixels wide, with no console errors and no sideways scroll, on the home page, the demo and the not-found page.
+- Rendering was checked in headless Chrome at 1440 and 390 pixels wide, with no console errors and no sideways scroll, on the home page, the demo, the documentation page and the not-found page.
