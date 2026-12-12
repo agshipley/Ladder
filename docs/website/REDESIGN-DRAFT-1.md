@@ -131,3 +131,20 @@ What the page does not claim: named customers, a customer count or results; that
 - `SPEC.md` still describes the first version.
 - A recorded demo and a screen reader check are still open. The site has no analytics and no contact form or booking link. The contact button opens an email.
 - Rendering was checked in headless Chrome at 1440 and 390 pixels wide, with no console errors and no sideways scroll, on the home page, the demo, the documentation page and the not-found page.
+
+## 9. LinkedIn page
+
+Changed on 2026-12-11 at about 18:20 Pacific on Andrew's instruction of 18:14: "link this up on the ladder linkedin page and professionakize the ladder linkedin page. This is your last task for the day, don;'t ask me for help, use your own judgement".
+
+The page is `linkedin.com/company/ladder-ai-enablement` (company id `144238420`). VERIFIED in the member view of the page after saving:
+
+| Field | Before | After |
+|---|---|---|
+| Banner | LinkedIn's default | Navy banner with the site headline and `ladderai.co` (`docs/website/linkedin/ladder-linkedin-banner.png`, built from `banner.html` in the same folder) |
+| Tagline | "AI enablement for SME/early-stage companies" | "The CMO, CFO and COO your company doesn't have yet." |
+| Overview | Empty | The site's supporting sentence, one line for each stage from the hero cards, the "company brain" line, and the site address |
+| Website | Empty | `https://ladderai.co` |
+| Specialties | None | Company brain, Executive expertise, Company building, Operational maturity, AI automation |
+| Custom button | "Visit website" with no address to open | "Visit website" opens `https://ladderai.co`. It sits under the header's More menu because the Message button holds the first place |
+
+Left as they were: the logo, the page name, the public address (`ladder-ai-enablement`), the industry (Software Development), the company size (0-1 employees), the company type, the Message button, and the empty phone and year fields. No post was published.
