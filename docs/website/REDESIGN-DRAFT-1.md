@@ -132,6 +132,19 @@ What the page does not claim: named customers, a customer count or results; that
 - A recorded demo and a screen reader check are still open. The site has no analytics and no contact form or booking link. The contact button opens an email.
 - Rendering was checked in headless Chrome at 1440 and 390 pixels wide, with no console errors and no sideways scroll, on the home page, the demo, the documentation page and the not-found page.
 
+## 8a. The essay, conformed to the site
+
+Changed at 21:35 Pacific on Andrew's instruction of 21:27: "take another look at the actual "essay" 'can your company be read', it needs to be slighly conformed to what Ladder now is on the website. It mentions a 30 person company, that's not what we're doing". This is the first change to the essay's own text since it was published.
+
+| Where | Before | After |
+|---|---|---|
+| "The second problem", second paragraph | "Picture a thirty-person company that has done the assembly." | "Picture a seed-stage startup that has done the assembly." |
+| "The second problem", first paragraph | "Companies that do this get a real improvement." | "That is a company brain, and companies that build one get a real improvement." |
+| Strip under the notes (page furniture, not essay text) | "The Ladder demo follows a sample company from its scattered documents to a graded board." Buttons "See the demo" and "What Ladder does" | "Ladder is built on this argument." followed by the site's supporting sentence. Buttons "See Ladder in action" and "Book a demo" |
+| Demo page introduction | "a thirty-person B2B software company with a seed round behind it" | "a seed-stage B2B software company" |
+
+Left as written: the opening section, which argues from large-company evidence before the essay turns to "a typical young company"; the contract-value example; the four kinds of gap; the cold-read test. The Google Doc copy of the essay was not changed.
+
 ## 9. LinkedIn page
 
 Changed on 2026-12-11 at about 18:20 Pacific on Andrew's instruction of 18:14: "link this up on the ladder linkedin page and professionakize the ladder linkedin page. This is your last task for the day, don;'t ask me for help, use your own judgement".
