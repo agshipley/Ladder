@@ -681,3 +681,29 @@ p { margin: 0; }
 .feature { padding: 72px 0; }
 .closing-k { font: 600 15px/1.3 var(--sans); color: #aab4d6; margin-bottom: 14px; }
 .closing .lede + .actions { margin-top: 0; }
+
+/* ---------- hero cards: the architecture, not one use case ---------- */
+.hero--dark .steps3 { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 64px; }
+.hero--dark .step { gap: 8px; padding: 28px 28px 30px; }
+.hero--dark .step:nth-child(1) { min-height: 0; }
+.hero--dark .step:nth-child(2) { min-height: 492px; }
+.hero--dark .step:nth-child(3) { min-height: 540px; }
+.hero--dark .step-n { font: 600 13px/1 var(--sans); letter-spacing: 0.05em; }
+.hero--dark .step h2 { font-size: 26px; line-height: 1.14; margin-top: 10px; }
+.hero--dark .step p:not(.step-what) { font-size: 16.5px; line-height: 1.45; margin-top: 4px; }
+.step-list { list-style: none; margin: 16px 0 0; padding: 18px 0 0; border-top: 1px solid var(--line-2); display: grid; gap: 12px; font: 500 16px/1.3 var(--sans); color: var(--ink); }
+.step--pilot .step-list { border-top-color: rgba(255, 255, 255, 0.32); color: #fff; }
+.step-list--icon li { display: flex; align-items: center; gap: 11px; }
+.step-list svg { width: 17px; height: 17px; flex: none; color: var(--blue); }
+.step-bars li { display: grid; gap: 7px; }
+.bar { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 5px; }
+.bar i { height: 8px; border-radius: 3px; background: rgba(255, 255, 255, 0.26); }
+.bar i.on { background: #dfe6ff; }
+@media (max-width: 900px) { .hero--dark .steps3 { grid-template-columns: minmax(0, 1fr); margin-top: 44px; } .hero--dark .step:nth-child(n) { min-height: 0; } }
+.dom4 { list-style: none; margin: 48px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.dom4 li { display: grid; gap: 8px; align-content: start; padding: 22px 20px 24px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+.dom4 svg { width: 22px; height: 22px; color: var(--blue); }
+.dom4 b { font: 600 19px/1.2 var(--sans); letter-spacing: -0.015em; }
+.dom4 span { font-size: 15.5px; line-height: 1.45; color: var(--ink-2); }
+@media (max-width: 900px) { .dom4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .dom4 { grid-template-columns: minmax(0, 1fr); } }

@@ -216,11 +216,11 @@
         { main: "Corvane Logistics looks healthy", sub: "largest account, onboarding complete, published case study", src: ["Corvane kickoff checklist.docx", "Case study, Corvane.pdf"] }
       ],
       close: "Start with Pellam. The customer notes name no owner for the account." },
-    { tab: "Draft", q: "Develop our Q1 sales strategy using what we learned from customers this year.",
-      lead: "Here is a first draft. It rests on the 27 closed deals, the three renewals due in Q1 and the lost-deal notes.",
-      draft: "Q1 strategy. Protect the base first: three renewals worth $134,400 a year come due before March 31. Then sell where we already win: 19 of the 27 closed deals are logistics and supply companies with 50 to 200 employees, and they closed in half the time of the rest. Stop discounting: the eight discounted deals renewed no better than the others.",
-      src: ["Pipeline 2026.xlsx", "Corvane MSA 2025.pdf", "Pellam order form 2025.pdf", "Mapleridge MSA and amendment 1.pdf", "Pricing and packaging.xlsx"],
-      close: "The draft uses booked revenue as the definition of contract value. The company has not chosen one yet." }
+    { tab: "Draft", q: "Draft next quarter's operating plan from our budget, our roadmap and what we told the board.",
+      lead: "Here is a first draft. It joins the October board deck, the budget and the product roadmap.",
+      draft: "Q1 operating plan. Three commitments to the board are still open: a SOC 2 report by March, two engineering hires and a pricing change. The budget covers both hires. The roadmap puts the pricing change behind the billing rebuild, and nobody is assigned to the rebuild until the second hire starts. Recommended order: hire first, rebuild billing second, change pricing third.",
+      src: ["Board Deck 2026-10.pdf", "Budget 2026.xlsx", "Product roadmap (Notion)", "Monthly P&L 2026-10.xlsx"],
+      close: "No document names an owner for the SOC 2 work. The plan marks it as unassigned." }
   ];
 
   var areas = [];
