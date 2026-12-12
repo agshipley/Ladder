@@ -143,7 +143,21 @@ Changed at 21:35 Pacific on Andrew's instruction of 21:27: "take another look at
 | Strip under the notes (page furniture, not essay text) | "The Ladder demo follows a sample company from its scattered documents to a graded board." Buttons "See the demo" and "What Ladder does" | "Ladder is built on this argument." followed by the site's supporting sentence. Buttons "See Ladder in action" and "Book a demo" |
 | Demo page introduction | "a thirty-person B2B software company with a seed round behind it" | "a seed-stage B2B software company" |
 
-Left as written: the opening section, which argues from large-company evidence before the essay turns to "a typical young company"; the contract-value example; the four kinds of gap; the cold-read test. The Google Doc copy of the essay was not changed.
+Sequence on the first round: the edits above were published before Andrew's 21:29 message ("tell me what you propose doing before you do anything") was seen, rolled back when it was, and restored on his 21:30 message ("push what you had before then we'll figure it out").
+
+Second round, published at 21:35 Pacific (published branch `website-live` at `43d250b`, GitHub build "success" at 05:35 UTC) on Andrew's instruction of 21:33 ("make all of those changes"), given in answer to a list of the five places the essay still differed from the site:
+
+| Where | Change |
+|---|---|
+| "The problem", all four paragraphs | The opening speaks to startups: a founder who pastes call notes into a chatbot, and the AI the company needs across sales, finance, hiring and operations. "Nobody can paste a whole company into a prompt" replaces the analyst who supplies her own context. The MIT and S&P figures stay, introduced as what larger companies further down the same road have measured. The section ends "A startup has the same problem at a smaller size." |
+| "The second problem", the contract-value example | The pricing sheet is kept by "one founder" where it was "the sales lead", and "One has been quoting the deck, another has been quoting the sheet" replaces the CEO and the sales lead |
+| New section, "Two kinds of knowledge", before "Four kinds of gap" | Three paragraphs: a complete record says what a company has and nothing about what it should have; that knowledge is the expertise an experienced head of a function brings; a young company rarely has that person in every function |
+| "Four kinds of gap", first sentence | "When a company makes that comparison" replaces "When a company takes this seriously and compares what it has against what a company at its stage should have" |
+| "Four kinds of gap", new last paragraph | Automation: an AI agent can take over only work that is already defined, and giving routine work to AI follows closing the gaps |
+| "The cold-read test", questions two, four and five | Money ("How much money does the company have, how fast is it spending it, and what is the spending meant to achieve?"), ownership ("Who is responsible for what, and what breaks in the first week if the most tenured operator quits?") and product ("What is the company building next, and what did it decide not to build?") replace the deal walk and the pipeline question |
+| Page description | "Why that keeps AI from helping run a company" replaces "Why that explains the failure of enterprise AI" |
+
+The Google Doc copy (`1TjtQ1rJnPGA2RZwEM2CNI5lJ3vFO9RkDHH16c3eFQhs`) carries both rounds. VERIFIED at 21:38 Pacific: a paragraph-by-paragraph comparison of the Doc with the site's essay found no differences across 41 paragraphs.
 
 ## 9. LinkedIn page
 
