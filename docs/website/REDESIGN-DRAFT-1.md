@@ -1,6 +1,6 @@
 # Ladder website: redesign, draft 3
 
-Written 2026-12-11 by the copy thread. This file replaces the notes on drafts 1 and 2, which Andrew rejected. Status: published. Andrew reviewed the preview at 17:01 Pacific, ordered two changes and the Documentation page, and ordered it pushed. The site files on branch `website` are at `6bd3b8d`, and the published branch `website-live` is at `e9c1ccb`. VERIFIED: `gh run list -R agshipley/Ladder` shows GitHub's build of `website-live` as completed with the result "success" at 01:06 UTC on December 12, which is 17:06 Pacific on December 11.
+Written 2026-12-11 by the copy thread. This file replaces the notes on drafts 1 and 2, which Andrew rejected. Status: published. Andrew reviewed the preview at 17:01 Pacific, ordered two changes and the Documentation page, and ordered it pushed. The published branch `website-live` is at `d1e664a`, made from the site files in `website` commit `8905cb0`. VERIFIED: `gh run list -R agshipley/Ladder` shows GitHub's build of `website-live` as completed with the result "success" at 01:08 UTC on December 12, which is 17:08 Pacific on December 11, and a fetch of `https://ladderai.co/index.html` at about 17:07 Pacific returned the new headline. Later commits on `website` change only this record.
 
 Tags: VERIFIED means a file was read or a call was made in this thread, and the evidence is named. REPORTED means it comes from a document or from Andrew. UNVERIFIED means it was not checked.
 
@@ -8,7 +8,7 @@ Tags: VERIFIED means a file was read or a call was made in this thread, and the 
 
 | Item | State |
 |---|---|
-| Files | Pushed to branch `website` of `agshipley/Ladder` at `6bd3b8d`, on top of the build thread's `318a002`. Push access was refused at 14:20 and granted at 17:05 after Andrew's instruction |
+| Files | Pushed to branch `website` of `agshipley/Ladder`, on top of the build thread's `318a002`. Branch `main` was not touched. Push access was refused at 14:20 and granted at 17:05 after Andrew's instruction |
 | Private preview | `https://claude.ai/artifact/5VAkbBTcGCt5FUNXNEyuGx` ("Ladder website, redesign draft 1", slug `245363c9-ee19-421c-ba5e-32769d5d0e9d`). The earlier preview "Ladder website draft" was left alone and still matches the live site |
 | Changed files | `site/index.html` (rewritten), `site/assets/site.css`, `site/assets/site.js`, `site/assets/sample.js`, `site/assets/demo.js`, `site/demo.html`, `site/docs.html` (new), the font preload line and the navigation label in `site/404.html` and `site/can-your-company-be-read.html`, `docs/website/make-preview.py` |
 | Fonts | `instrument-sans-latin-wght-normal.woff2` added to `site/assets/fonts/` (SIL Open Font License, from the `@fontsource-variable/instrument-sans` package). `public-sans-latin-wght-normal.woff2` removed |
