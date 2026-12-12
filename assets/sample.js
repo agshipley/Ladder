@@ -200,28 +200,27 @@
 
   /* Three kinds of question for the home page. All invented, and consistent with the findings above. */
   var ASK = [
-    { tab: "Find", q: "Which customer contracts renew before the end of March?",
-      lead: "Three contracts renew before March 31.",
+    { tab: "Find", q: "What should I know before my board meeting tomorrow?",
+      lead: "Three things have changed since the January deck, and one of them contradicts it.",
       rows: [
-        { main: "Corvane Logistics", sub: "renews January 15, $52,000 a year", src: ["Corvane MSA 2025.pdf, section 9"] },
-        { main: "Pellam Health", sub: "renews February 28, $38,400 a year", src: ["Pellam order form 2025.pdf"] },
-        { main: "Mapleridge Supply", sub: "renews March 20, $44,000 a year", src: ["Mapleridge MSA and amendment 1.pdf"] }
+        { main: "Revenue is ahead of plan", sub: "October closed at $84,000, up 6% on September", src: ["Monthly P&L 2026-10.xlsx", "Board Deck 2026-01.pdf, slide 4"] },
+        { main: "Your largest account is up for renewal", sub: "Corvane renews January 15, and either side can give notice until November 16", src: ["Corvane MSA 2025.pdf, section 9"] },
+        { main: "The deck and the model disagree on contract value", sub: "the deck says $48,000 and the model computes $36,200 from the 27 closed deals", src: ["Board Deck 2026-01.pdf, slide 9", "Model v5 FINAL v2.xlsx"] }
       ],
-      close: "Corvane's contract renews automatically unless either side gives 60 days' notice." },
-    { tab: "Connect", q: "What do we have on Corvane Logistics?",
-      lead: "Five documents mention Corvane.",
+      close: "Settle the contract value definition before the meeting. A director who reads both documents will ask." },
+    { tab: "Connect", q: "Which of our customers should we be worried about, and why?",
+      lead: "Two accounts show warning signs across contracts, invoices and onboarding records.",
       rows: [
-        { main: "The signed agreement and one amendment", sub: "", src: ["Corvane MSA 2025.pdf", "Corvane amendment 1.pdf"] },
-        { main: "The kickoff checklist", sub: "completed in May", src: ["Corvane kickoff checklist.docx"] },
-        { main: "A published case study", sub: "", src: ["Case study, Corvane.pdf"] },
-        { main: "The January board deck", sub: "slide 12 lists Corvane as the largest account", src: ["Board Deck 2026-01.pdf"] }
+        { main: "Pellam Health", sub: "renews February 28, paid its last two invoices late and never finished onboarding", src: ["Pellam order form 2025.pdf", "QuickBooks, receivables aging", "Pellam kickoff checklist.docx"] },
+        { main: "Mapleridge Supply", sub: "renews March 20, and its amendment cut the seat count by a third", src: ["Mapleridge MSA and amendment 1.pdf"] },
+        { main: "Corvane Logistics looks healthy", sub: "largest account, onboarding complete, published case study", src: ["Corvane kickoff checklist.docx", "Case study, Corvane.pdf"] }
       ],
-      close: "No support history is included. Support runs in Slack, which is not connected." },
-    { tab: "Draft", q: "Draft this month's investor update from the board deck and the October P&L.",
-      lead: "Here is a first draft. Each figure comes from the two documents you named.",
-      draft: "October update. Revenue for the month was $84,000, up 6% on September. Two new customers signed, and one renewal closed early. Cash at month end was $5.2 million.",
-      src: ["Monthly P&L 2026-10.xlsx", "Board Deck 2026-10.pdf"],
-      close: "The last investor update in the brain went out in July." }
+      close: "Start with Pellam. The customer notes name no owner for the account." },
+    { tab: "Draft", q: "Develop our Q1 sales strategy using what we learned from customers this year.",
+      lead: "Here is a first draft. It rests on the 27 closed deals, the three renewals due in Q1 and the lost-deal notes.",
+      draft: "Q1 strategy. Protect the base first: three renewals worth $134,400 a year come due before March 31. Then sell where we already win: 19 of the 27 closed deals are logistics and supply companies with 50 to 200 employees, and they closed in half the time of the rest. Stop discounting: the eight discounted deals renewed no better than the others.",
+      src: ["Pipeline 2026.xlsx", "Corvane MSA 2025.pdf", "Pellam order form 2025.pdf", "Mapleridge MSA and amendment 1.pdf", "Pricing and packaging.xlsx"],
+      close: "The draft uses booked revenue as the definition of contract value. The company has not chosen one yet." }
   ];
 
   var areas = [];
