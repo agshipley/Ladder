@@ -18,7 +18,7 @@ Tags: VERIFIED means a file was read or a call was made in this thread, and the 
 
 All from 2026-12-11, Pacific time, word for word.
 
-13:43, on the first version: quoted in `COPY-HANDOFF.md`, section 2.
+13:43, on the first version: not reproduced here.
 
 14:04: "the memory layer is the brain, it's what we've done for VV, for RG, for TBC. It's the thing that is most immediately valuable to most clients and it replicates offers they get from other providers. The three stages are what separate Ladder from just an external brain function, but the way it is presented in the current draft communicates NONE of this. Moreover, the maturity analysis is presented as counterintuitive and disorganized (83 areas? that just sounds sloppy and communicates nothing). Overall this is a design task. I'm not a web developer. I'm not a copywriter. I'm not a marketing expert. I've provided examples, but to do that work well you need to REALLY understand both Ladder's current value props, and to understand that we are also presenting what Ladder *could be* as it grows. We are a tech startup, not an insurance firm or a medical clinic"
 

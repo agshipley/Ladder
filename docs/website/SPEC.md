@@ -1,6 +1,6 @@
 # Ladder website: spec
 
-Version 1.3, 2026-12-11. Status: reviewed by Andrew ("good enough for now"), pushed, and published with GitHub Pages. The domain is `ladderai.co`, bought at Wix on 2026-12-11. The site has been live at `https://ladderai.co` with HTTPS enforced since 14:29 Pacific on 2026-12-11. The copy is due for a rewrite with Andrew. His critique and the state of the site are in `docs/website/COPY-HANDOFF.md`.
+Version 1.3, 2026-12-11. Status: reviewed by Andrew ("good enough for now"), pushed, and published with GitHub Pages. The domain is `ladderai.co`, bought at Wix on 2026-12-11. The site has been live at `https://ladderai.co` with HTTPS enforced since 14:29 Pacific on 2026-12-11. The copy is due for a rewrite with Andrew.
 
 ## 1. Purpose and reader
 
