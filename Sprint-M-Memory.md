@@ -1,10 +1,10 @@
 # Sprint M — Memory: Heterogeneous Ingestion
 
 **Layer:** Memory (Layer 1)
-**Goal:** ingest a company's heterogeneous documents into an owned, queryable, cross-linked corpus — generalizing AbrainOAG's conversation-only pipeline to arbitrary real-world formats, with meaning preserved.
+**Goal:** ingest a company's heterogeneous documents into an owned, queryable, cross-linked corpus — generalizing the internal knowledge brain's conversation-only pipeline to arbitrary real-world formats, with meaning preserved.
 **Depends on:** nothing above it. This is the foundation.
 **Status:** complete. The selection probe chose Unstructured as the parser and kept gbrain for serving; the resolved stack and design rules are in [`Ladder-Roadmap.md`](Ladder-Roadmap.md) §3. This spec is kept as written, as the record of how the layer was scoped.
-**Proven base:** AbrainOAG's serving/hosting/retrieval/enrichment stack works. The net-new work is the ingestion front-end.
+**Proven base:** the internal knowledge brain's serving/hosting/retrieval/enrichment stack works. The net-new work is the ingestion front-end.
 
 ---
 
@@ -47,7 +47,7 @@ Per-format glue scope: xlsx non-trivial (multi-sheet table HTML); docx trivial (
 
 ## Task 2 — Engine selection (adopt, don't build; license gate first)
 
-Ladder does not write a heterogeneous-ingestion pipeline from scratch. This capability has existed in the AI-enablement space for years; the job is to *adopt* a proven engine, not reinvent it. Based on Task 1 results, select from existing options — candidates include R2R (SciPhi), OpenDocuments, MMORE-style extraction, Unstructured, or extending the AbrainOAG/gbrain stack with a proven loader library. Evaluate in this order:
+Ladder does not write a heterogeneous-ingestion pipeline from scratch. This capability has existed in the AI-enablement space for years; the job is to *adopt* a proven engine, not reinvent it. Based on Task 1 results, select from existing options — candidates include R2R (SciPhi), OpenDocuments, MMORE-style extraction, Unstructured, or extending the internal knowledge brain's gbrain stack with a proven loader library. Evaluate in this order:
 
 1. **License gate — first and disqualifying.** Ladder deploys a separate instance per paying customer, so the engine's license must permit commercial multi-deployment. Permissive (MIT, Apache 2.0, BSD) passes. Restrictive (AGPL, SSPL, open-core commercial riders, modified-Apache multi-tenant conditions) may forbid exactly what Ladder does — disqualified regardless of quality. Confirm the license explicitly before evaluating anything else.
 2. **Reliability on the probe files.** Of the license-clear options, which preserved the most meaning on the Task 1 reference-corpus sample — especially the structure-heavy files. Every tool claims great ingestion; only the probe result counts.
@@ -67,7 +67,7 @@ With a license-clear engine selected, the work is integration plus the thin cust
 2. **Structure-is-meaning (hard):** spreadsheets, decks, scanned/image PDFs (OCR). Each needs a format-specific transform that preserves structure (a cap table becomes a structured entry, not a number wall). Build second, per the Task 1 taxonomy.
 3. **Visual (hardest / optional v1):** diagrams, images. Vision-model description or explicit skip. Decide per the reference company's actual reliance on these — do not over-invest if they are decorative.
 
-**Reuse:** the AbrainOAG vault taxonomy (numbered folders, entities, typed links), hosting (Supabase + Railway), embedding/enrichment, and the extraction/graph discipline. The corpus-to-vault skill is the starting methodology, extended past conversations.
+**Reuse:** the internal knowledge brain's vault taxonomy (numbered folders, entities, typed links), hosting (Supabase + Railway), embedding/enrichment, and the extraction/graph discipline. The corpus-to-vault skill is the starting methodology, extended past conversations.
 
 **Idempotency:** re-ingesting an unchanged file must not duplicate. Key on a stable per-file identity (hash/path), same discipline as the conversation importer.
 
@@ -83,7 +83,7 @@ Before ingesting anything sensitive, classify the corpus by sensitivity (cap tab
 
 - The probe (Task 1) is complete and its per-format taxonomy documented.
 - The pipeline ingests all easy-tier and the prioritized hard-tier formats from the reference-corpus set, idempotently, with meaning preserved per the taxonomy.
-- The ingested reference corpus is queryable end-to-end (same proof as AbrainOAG: known query returns the right entry with sources).
+- The ingested reference corpus is queryable end-to-end (same proof as the internal knowledge brain: known query returns the right entry with sources).
 - Every third-party dependency introduced is in the portability ledger.
 - A sensitivity classification exists and the pipeline supports a local-only path.
 

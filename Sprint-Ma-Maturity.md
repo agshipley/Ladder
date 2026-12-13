@@ -73,7 +73,7 @@ of a customer.
 
 Build the classifier that reads the ingested corpus and maps what exists to reference categories. For each category, determine: present / thin / absent, with the evidence (which corpus entries support the judgment).
 
-**Reuse:** the evidence-weighted, attribution-disciplined approach from AbrainOAG's entity tiering. A category is "present" only with attributed evidence, not a bare keyword match — the same discipline that stopped false-confident entity profiles.
+**Reuse:** the evidence-weighted, attribution-disciplined approach from the internal knowledge brain's entity tiering. A category is "present" only with attributed evidence, not a bare keyword match — the same discipline that stopped false-confident entity profiles.
 
 ---
 

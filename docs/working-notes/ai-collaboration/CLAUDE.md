@@ -1,6 +1,6 @@
 # Ladder — Project Root
 
-Ladder is a single-tenant, self-hostable company knowledge OS with three layers: **Memory → Maturity → Leverage**. It is the generalized successor to the AbrainOAG pilot.
+Ladder is a single-tenant, self-hostable company knowledge OS with three layers: **Memory → Maturity → Leverage**. It is the generalized successor to an internal knowledge-brain pilot.
 
 ## Read these before working in this repo
 
@@ -12,7 +12,7 @@ Read in this order:
    - **Sprint-M-Memory.md** — heterogeneous ingestion (adopt an engine, don't build one)
    - **Sprint-Ma-Maturity.md** — reference model, gap detection, the board
    - **Sprint-L-Leverage.md** — automation loops (the SDR loop first)
-4. **Ladder-Build-Lessons.md** — measured facts, standing rules, and process lessons from the AbrainOAG pilot and the first instance build. Consult alongside the specs.
+4. **Ladder-Build-Lessons.md** — measured facts, standing rules, and process lessons from the internal knowledge-brain pilot and the first instance build. Consult alongside the specs.
 
 ## Non-negotiable principles (full detail in the roadmap)
 
@@ -20,7 +20,7 @@ Read in this order:
 - **Single-tenant, replicated.** Each company its own isolated instance. No multi-tenant system in the pilot.
 - **Probe before parse. Verify on one before scaling. Scale verification to what's at risk** — full rigor for tracked-corpus writes, a dry-run glance for disposable infrastructure.
 - **Ingestion is a solved commodity capability.** Sprint M selects an engine and scopes glue; it is not a viability test.
-- **Reuse AbrainOAG.** The memory layer's serving/hosting/enrichment half is already built and proven there — Ladder re-runs that recipe rather than rebuilding it.
+- **Reuse the internal knowledge brain.** The memory layer's serving/hosting/enrichment half is already built and proven there — Ladder re-runs that recipe rather than rebuilding it.
 
 ## Status
 
