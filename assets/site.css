@@ -67,7 +67,7 @@ p { margin: 0; }
 .brand { display: inline-flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; font: 600 19px/1 var(--sans); letter-spacing: -0.01em; }
 .brand img { width: 30px; height: 30px; display: block; }
 .nav { display: flex; align-items: center; gap: 28px; }
-.nav a { color: var(--ink); text-decoration: none; font-size: 15px; font-weight: 500; }
+.nav a { color: var(--ink); text-decoration: none; font-size: 15px; font-weight: 500; white-space: nowrap; }
 .nav a:hover { color: var(--blue); }
 .nav a[aria-current="page"] { color: var(--blue); }
 .nav .btn { color: #fff; }
@@ -76,9 +76,17 @@ p { margin: 0; }
   .nav .nav-opt { display: none; }
 }
 @media (max-width: 420px) {
-  .nav { gap: 13px; }
+  .nav { gap: 11px; }
+  .nav a { font-size: 14px; }
   .brand { font-size: 17px; gap: 9px; }
   .nav .btn { padding: 9px 11px; }
+}
+@media (max-width: 380px) {
+  .nav { gap: 9px; }
+  .nav a { font-size: 13.5px; }
+  .brand { font-size: 16px; gap: 7px; }
+  .brand img { width: 26px; height: 26px; }
+  .nav .btn { padding: 8px 9px; font-size: 13px; }
 }
 
 .site-head--blue { position: static; background: var(--navy); border-bottom: 0; backdrop-filter: none; }
