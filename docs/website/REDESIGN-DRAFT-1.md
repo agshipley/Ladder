@@ -254,7 +254,7 @@ Reading taken: "sentence fluency" means how each sentence reads. Positioning, st
 
 Andrew's instruction of 09:51 Pacific on 2026-12-13: "Let's refer to this as a White Paper moving forward and label it "Our Thesis" on the website".
 
-Status: on branch `website` at commit `148c51a`. Not published. Claude's auto mode permission check refused the push to `website-live` at about 10:05 Pacific, so the live site still reads "Thinking" until Andrew approves the publish.
+Status: published at 09:55 Pacific on Andrew's instruction of 09:54 ("yes, publish and push"). Published branch `website-live` is at `58e49bb`. VERIFIED: `gh run list -R agshipley/Ladder` shows the build of that commit as completed with the result "success" at 17:55 UTC on December 13, and a fetch of `https://ladderai.co/` at about 09:57 Pacific returned the navigation Product, Demo, Our Thesis, Docs, Book a demo, with no "Thinking" on the page. Auto mode had refused the first push at about 09:53, before he approved it.
 
 | Where | Was | Now |
 |---|---|---|
@@ -265,3 +265,29 @@ Status: on branch `website` at commit `148c51a`. Not published. Claude's auto mo
 Not changed: the page's own title and address (`can-your-company-be-read.html`), its text, and the home page button "Read more". The words "white paper" do not appear on the site. The document is called the white paper in the record from here on.
 
 Checked in headless Chrome at 1440, 390, 375 and 360 pixels wide: the label sits on one line with no console errors and no sideways scroll. At 360 pixels the logo and the first link overlapped before this change and no longer do.
+
+## 12. White paper revision of 2026-12-13
+
+Andrew's instruction of 09:51 Pacific: "here are some proposed revisions for the "essay." Please review, consider which to adopt, and then implement revisions as appropriate to strengthen." The revisions are an eleven-part editorial memorandum dated December 12, 2026, which he attached at 09:55. The document is called the white paper from here on.
+
+Status: on branch `website` and in the private preview (version `1797184812-0f2a`). Not published. The Google Doc copy is unchanged and still matches the live page. Every edit, with the old and new text, is in `docs/website/white-paper-revision-2026-12-13.py`.
+
+Length: 2,081 words before and 2,818 after, counted on the article without the notes. The memo asked that the paper not become substantially longer. The additions are about a third.
+
+Which revisions to adopt, and where each sits, is Claude's choice and open to overrule.
+
+| Memo part | Decision | What changed in the paper |
+|---|---|---|
+| II. Empirical foundation | Adopted | "The problem", last paragraph: the paper no longer says the explanation for the failure rates "has to lie" in the company. It names other causes, and claims the condition of the company as one independent cause. The memo's distinction between tasks a machine can perform and tasks a company can hand over is used. One sentence in "What it means for a company to be legible" now says the statistics record this "in part" |
+| III. Unwritten versus not built | Adopted | "Two kinds of knowledge", new last paragraph: two companies whose records say nothing about how they find customers. One has a process nobody wrote down. The other has no process. It leads into the four kinds of gap |
+| IV. Economics of legibility | Adopted | New section "Why companies have lived with it", three paragraphs, after "Where the knowledge actually is": why leaving things unwritten was the sensible choice, how AI lowers the cost and raises the return, and that not everything should be written down |
+| V. Historical analogy | Adopted, short | Two sentences in the paragraph on the books and the codebase: being readable changed what those functions could do. The automation paragraph picks this up |
+| VI. Cold-read test | Adopted in part | "Measurement" and "number" now read "test" and "comparison". A third outcome is named (neither the record nor the founders have an answer). A new paragraph gives two cautions: a model can miss an answer that is in the record, and agreement is not proof. Not adopted: the three tables. The memo itself puts the fuller method in a later paper |
+| VII. Four gap classes | Adopted in part | The onboarding manual example is in the fourth kind of gap. A new short paragraph says one function usually has gaps of more than one kind and the order matters. Not adopted: the table of gap class, resolution and evidence, which repeats the prose |
+| VIII. Executive expertise | Adopted, short | "Two kinds of knowledge", second paragraph: a young company cannot yet justify the salaries, the usual substitutes have to learn the company first, and AI lowers the cost of expertise on the same condition. No separate concluding section was added |
+| IX. Maturity as a priority question | Adopted, short | "Two kinds of knowledge", third paragraph: the stage matters and the comparison shows which gaps are worth closing now. The automation paragraph says a company does not have to close every gap before AI is useful |
+| X. Four later essays | Not acted on | Outside this instruction |
+
+Not changed: the title, the section order, the five questions, the notes and the strip under them.
+
+Checked in headless Chrome at 1440 and 390 pixels wide: no console errors and no sideways scroll. No dash characters or semicolons in the new text.
