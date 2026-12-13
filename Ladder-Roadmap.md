@@ -1,22 +1,22 @@
 # Ladder — Product Roadmap
 
 **Status:** Memory and Maturity built; Leverage built as a board-qualified menu, with live automation loops next (current detail in [`STATE-OF-LADDER.md`](STATE-OF-LADDER.md)).
-**Governs:** the Ladder product build. Ladder generalizes an earlier personal knowledge-base pilot, AbrainOAG, to company documents.
+**Governs:** the Ladder product build. Ladder generalizes an earlier personal knowledge-base pilot to company documents.
 **Companion docs:** `Ladder-Product-Concept.md` (the what and why), the three sprint specs (the how)
 
 ---
 
 ## 0. What this document is
 
-The build sequence for Ladder — a single-tenant, self-hostable company knowledge OS with three layers (Memory, Maturity, Leverage). It defines the order of work, the decision gates between phases, the pilot structure, and the principles carried forward from the AbrainOAG build. It is deliberately staged: each layer earns the right to the next, and the riskiest, highest-value layer (Leverage) is approached last and last-committed.
+The build sequence for Ladder — a single-tenant, self-hostable company knowledge OS with three layers (Memory, Maturity, Leverage). It defines the order of work, the decision gates between phases, the pilot structure, and the principles carried forward from the internal knowledge-brain build. It is deliberately staged: each layer earns the right to the next, and the riskiest, highest-value layer (Leverage) is approached last and last-committed.
 
 This roadmap does not restate the product concept. Read `Ladder-Product-Concept.md` first.
 
 ---
 
-## 1. Inherited principles (non-negotiable, carried from AbrainOAG)
+## 1. Inherited principles (non-negotiable, carried from the internal knowledge brain)
 
-These governed the AbrainOAG build and govern this one. They are not re-litigated per sprint.
+These governed the internal knowledge-brain build and govern this one. They are not re-litigated per sprint.
 
 - **Probe before parse.** Never assume the shape of an input. Read one real record, map it, then build. The most expensive mistakes come from assuming a structure and discovering it wrong after it has propagated.
 - **Verify on one before scaling.** Every phase proves itself on a single record or known query before running on the full set.
@@ -36,9 +36,9 @@ These governed the AbrainOAG build and govern this one. They are not re-litigate
 The layers are a dependency ladder. Each is a sprint (or sprint cluster) with its own spec. The order is forced by the dependency chain, not by preference.
 
 ### Phase M — Memory (heterogeneous ingestion)
-**Goal:** ingest a company's heterogeneous documents (Office, PDF, spreadsheets, images, code) into an owned, queryable, cross-linked corpus — generalizing AbrainOAG's conversation-only pipeline to arbitrary formats.
+**Goal:** ingest a company's heterogeneous documents (Office, PDF, spreadsheets, images, code) into an owned, queryable, cross-linked corpus — generalizing the internal knowledge brain's conversation-only pipeline to arbitrary formats.
 **Why first:** everything above depends on the corpus existing and being high-fidelity. This is also where the single biggest unproven assumption lives (ingestion fidelity on structure-heavy files).
-**Proven base:** AbrainOAG validated the serving/hosting/retrieval half. The net-new work is the ingestion front-end.
+**Proven base:** the internal knowledge brain validated the serving/hosting/retrieval half. The net-new work is the ingestion front-end.
 **Gate to next phase:** the reference-corpus selection probe (Sprint M, Task 1) identifies which license-clear engine produces the most usable output, and a per-format vault-entry taxonomy plus the glue scope are defined. This is an engine-and-effort decision, not a viability test — ingestion is a solved commodity capability.
 
 ### Phase Ma — Maturity (reference model + gap detection + board)
@@ -61,7 +61,7 @@ The layers are a dependency ladder. Each is a sprint (or sprint cluster) with it
 The Memory layer is locked. Three components, one new.
 
 - **Parser — Unstructured (Apache-2.0).** The single new component. Converts heterogeneous files into structured elements (Title, NarrativeText, ListItem, Table). Selected outright.
-- **Platform — gbrain (reused whole from AbrainOAG).** Every layer downstream of parsing: ingestion → embedding (inline at write) → Postgres/pgvector → retrieval → MCP serving → Railway hosting. Carried over, minus the nightly enrichment cycle — retired 2026-07-17: Ladder's corpus is evidence and is immutable post-ingest; no autonomous content mutation. Indexing happens at storage time (put_page embeds inline).
+- **Platform — gbrain (reused whole from the internal knowledge brain).** Every layer downstream of parsing: ingestion → embedding (inline at write) → Postgres/pgvector → retrieval → MCP serving → Railway hosting. Carried over, minus the nightly enrichment cycle — retired 2026-07-17: Ladder's corpus is evidence and is immutable post-ingest; no autonomous content mutation. Indexing happens at storage time (put_page embeds inline).
 - **Glue — a thin custom layer.** The only ingestion code written for Ladder. Maps Unstructured element output to gbrain vault entries.
 
 **Rejected: R2R and all-in-one RAG platforms.** They re-acquire the platform layers gbrain already owns, to deliver a parser obtainable directly from Unstructured. R2R's hi-res mode delegates to Unstructured anyway. The trade only makes sense greenfield; Ladder is not greenfield.
@@ -93,7 +93,7 @@ The Memory layer is locked. Three components, one new.
 ## 5. Decision gates (explicit go/no-go points)
 
 1. **Engine selection and glue scope** (end of Sprint M, Task 1): which license-clear engine produces the most usable output, and how much custom glue does a good vault entry require? This is an effort-and-selection decision — "engine X plus this much glue," or "write more glue," or "try a different engine." Ingestion capability is assumed (it is commodity); the decision is which tool and how much work, never whether the product can exist. Resolved — see §3 (Unstructured selected; glue scoped).
-2. **Engine choice** (during Sprint M): reuse the AbrainOAG/gbrain stack, or adopt a heterogeneous-ingestion framework (R2R, OpenDocuments, MMORE-style) behind the strangler boundary. Decided by the probe result, not in the abstract. Resolved — see §3 (gbrain stack retained; R2R rejected).
+2. **Engine choice** (during Sprint M): reuse the internal knowledge brain's gbrain stack, or adopt a heterogeneous-ingestion framework (R2R, OpenDocuments, MMORE-style) behind the strangler boundary. Decided by the probe result, not in the abstract. Resolved — see §3 (gbrain stack retained; R2R rejected).
 3. **Reference-model generality** (during Sprint Ma): does a reference-corpus-derived model transfer to Customer A's different sector, or does it encode reference-company-specific assumptions? Tested by running the board against Customer A's real corpus. **Open.**
 4. **Leverage go/no-go** (before Sprint L): only proceed if Memory and Maturity are proven. Then commit only to one narrow loop, with a second go/no-go after that loop is attempted. **Passed** for the menu and resolver; the first live loop is pending.
 
@@ -101,7 +101,7 @@ The Memory layer is locked. Three components, one new.
 
 ## 6. What each phase reuses vs. builds new
 
-| Phase | Reuses from AbrainOAG | Builds new |
+| Phase | Reuses from the internal knowledge brain | Builds new |
 |-------|----------------------|------------|
 | Memory | Vault structure, Supabase+Railway hosting, MCP+OAuth serving, inline embedding, portability-ledger discipline | Heterogeneous ingestion front-end; per-format extraction + vault-entry taxonomy |
 | Maturity | The corpus as input; the graph | Reference model (11 categories, 83 areas); classifier; gap detection (absence/thinness/inconsistency); tile-board UI; corpus-to-document generation |

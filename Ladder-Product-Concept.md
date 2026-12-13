@@ -26,7 +26,7 @@ The three layers are not parallel features. They are a dependency chain: each la
 
 The company's heterogeneous documents — spreadsheets, decks, PDFs, governance files, code, transcripts, financials — ingested into a single owned, cross-linked, queryable knowledge layer, accessible from any AI client through an open protocol. This is the corpus: durable, searchable, and self-enriching as it grows.
 
-This layer is **built and in production**. It generalizes an earlier personal knowledge-base pilot (AbrainOAG, which ingested AI conversation logs) to arbitrary company documents.
+This layer is **built and in production**. It generalizes an earlier personal knowledge-base pilot (an internal knowledge brain that ingested AI conversation logs) to arbitrary company documents.
 
 ### Layer 2 — Maturity
 
