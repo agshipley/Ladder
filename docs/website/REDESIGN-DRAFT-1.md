@@ -291,3 +291,12 @@ Which revisions to adopt, and where each sits, is Claude's choice and open to ov
 Not changed: the title, the section order, the five questions, the notes and the strip under them.
 
 Checked in headless Chrome at 1440 and 390 pixels wide: no console errors and no sideways scroll. No dash characters or semicolons in the new text.
+
+## 13. White paper restored to the December 11 text
+
+Andrew, 14:18 Pacific on 2026-12-13: "I handed you something useable on Friday and you have overwritten it with shit." At 14:19: "give me the friday text now".
+
+The revision in section 12 is withdrawn. The white paper page and the Google Doc again carry the text as it stood on the night of December 11 (2,081 words, eight sections). The "Our Thesis" label from section 11 stays. None of the rewrites drafted on the afternoon of December 13 was published.
+
+- Site: commit `0fc2492` on branch `website`, published branch `website-live` at `bde851e`. VERIFIED: `gh run list -R agshipley/Ladder` shows the build as completed with the result "success" at 22:20 UTC, the page file on `website-live` is byte-identical to the file restored from commit `0146d98`, and a fresh fetch of the live page shows eight sections with "The technology is not the weak link in this story." after the statistics paragraph.
+- Google Doc: 17 paragraphs changed back or removed in one batch. VERIFIED: a paragraph-by-paragraph comparison of the Doc with the page found 44 paragraphs and headings in each and no differences, with every heading in its heading style.
