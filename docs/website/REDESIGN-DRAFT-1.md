@@ -249,3 +249,17 @@ Reading taken: "sentence fluency" means how each sentence reads. Positioning, st
 | Demo step 5, "Metrics definitions" card | The area is read again on the next board run. In this example it comes back In place. | The area is read again the next time the board is run, and in this example it comes back In place. |
 | Demo step 5, note on the automation panel | Stage 3. A few items. | Stage 3, a few examples |
 | Demo step 5, closing line | To see this on your own company, get in touch. | To see Ladder at work on your own company, get in touch. |
+
+## 11. "Thinking" relabeled "Our Thesis"
+
+Andrew's instruction of 09:51 Pacific on 2026-12-13: "Let's refer to this as a White Paper moving forward and label it "Our Thesis" on the website".
+
+| Where | Was | Now |
+|---|---|---|
+| Header navigation and footer "Company" column, all seven pages | Thinking | Our Thesis |
+| Home page, small label over "Can your company be read?" | Thinking | Our Thesis |
+| `site/assets/site.css`, header links | Could wrap to two lines | `white-space: nowrap`, and smaller type and spacing at 420 and 380 pixels wide so the longer label fits on one line |
+
+Not changed: the page's own title and address (`can-your-company-be-read.html`), its text, and the home page button "Read more". The words "white paper" do not appear on the site. The document is called the white paper in the record from here on.
+
+Checked in headless Chrome at 1440, 390, 375 and 360 pixels wide: the label sits on one line with no console errors and no sideways scroll. At 360 pixels the logo and the first link overlapped before this change and no longer do.
