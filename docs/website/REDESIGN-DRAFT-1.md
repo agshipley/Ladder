@@ -254,6 +254,8 @@ Reading taken: "sentence fluency" means how each sentence reads. Positioning, st
 
 Andrew's instruction of 09:51 Pacific on 2026-12-13: "Let's refer to this as a White Paper moving forward and label it "Our Thesis" on the website".
 
+Status: on branch `website` at commit `148c51a`. Not published. Claude's auto mode permission check refused the push to `website-live` at about 10:05 Pacific, so the live site still reads "Thinking" until Andrew approves the publish.
+
 | Where | Was | Now |
 |---|---|---|
 | Header navigation and footer "Company" column, all seven pages | Thinking | Our Thesis |
