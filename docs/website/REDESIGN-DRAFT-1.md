@@ -270,7 +270,7 @@ Checked in headless Chrome at 1440, 390, 375 and 360 pixels wide: the label sits
 
 Andrew's instruction of 09:51 Pacific: "here are some proposed revisions for the "essay." Please review, consider which to adopt, and then implement revisions as appropriate to strengthen." The revisions are an eleven-part editorial memorandum dated December 12, 2026, which he attached at 09:55. The document is called the white paper from here on.
 
-Status: on branch `website` and in the private preview (version `1797184812-0f2a`). Not published. The Google Doc copy is unchanged and still matches the live page. Every edit, with the old and new text, is in `docs/website/white-paper-revision-2026-12-13.py`.
+Status: published at 10:02 Pacific on Andrew's instruction of 10:01 ("yes please make the updates"). Published branch `website-live` is at `0e204f5`. VERIFIED: `gh run list -R agshipley/Ladder` shows the build as completed with the result "success" at 18:02 UTC on December 13, and a fetch of the live page at about 10:05 Pacific returned the new section heading and the new paragraphs. The Google Doc copy carries the same text. VERIFIED at about 10:06 Pacific: a paragraph-by-paragraph comparison of the Doc with the page found the same 51 paragraphs and headings, differing only in how the two note marks are written in one paragraph that was not edited. Every edit, with the old and new text, is in `docs/website/white-paper-revision-2026-12-13.py`.
 
 Length: 2,081 words before and 2,818 after, counted on the article without the notes. The memo asked that the paper not become substantially longer. The additions are about a third.
 
